@@ -1,0 +1,10 @@
+{
+  "name": "blender-film",
+  "version": "1.0.0",
+  "description": "Makes realistic films and game models in Blender together with you: questions first, then a storyboard, then the whole film as boxes, and only after your yes the real pictures. With a complete 96-second sample film.",
+  "author": { "name": "acanturgut", "url": "https://github.com/acanturgut" },
+  "homepage": "https://github.com/acanturgut/blender-film",
+  "repository": "https://github.com/acanturgut/blender-film",
+  "license": "MIT",
+  "keywords": ["blender", "film", "animation", "cycles", "rendering", "storyboard", "vfx", "sound", "game-models"]
+}

@@ -1,0 +1,6557 @@
+{
+ "units": "metres and degrees; x to the east (from the main gate to the ammunition area), y to the north, z up; the middle of the headquarters is 0, 0, 0; turn = anticlockwise seen from above. In a glTF scene that is x, z, -y",
+ "note": "the island itself, its roads and earth walls are not models: they are described here as simple shapes. film_size = length and width of the house in the film where the model has another size",
+ "count": {
+  "headquarters": 1,
+  "barrack": 7,
+  "barrack_small": 2,
+  "hall": 2,
+  "pumphouse": 1,
+  "launcher": 3,
+  "loader": 3,
+  "radar": 1,
+  "cabin": 1,
+  "net": 1,
+  "genset": 3,
+  "cables": 1,
+  "gun_ring": 3,
+  "flak": 3,
+  "crates_big": 5,
+  "fence": 346,
+  "razor_wire": 346,
+  "tower": 7,
+  "guardhouse": 1,
+  "barrier": 1,
+  "gate_right": 1,
+  "gate_left": 1,
+  "jersey": 22,
+  "stop_sign": 3,
+  "board": 2,
+  "area_sign": 13,
+  "flagpole": 3,
+  "flood_light": 13,
+  "fuel_tank": 4,
+  "depot_tank": 4,
+  "fuel_lorry": 3,
+  "shelter": 2,
+  "lorry": 17,
+  "tank": 13,
+  "jeep": 7,
+  "container": 15,
+  "container_red": 4,
+  "bunker": 3,
+  "water_tower": 1,
+  "mast": 1,
+  "radar_tower": 1,
+  "nest": 1,
+  "baskets": 8,
+  "barrels": 10,
+  "pile": 8,
+  "crates": 9,
+  "basin_wall_sign": 5,
+  "basin_wall": 55,
+  "basin_pipe": 2,
+  "power_pole": 8,
+  "power_pole_box": 1
+ },
+ "things": [
+  {
+   "file": "headquarters",
+   "model": "headquarters",
+   "at": [0, 0, 0],
+   "turn": 0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [34.0, 11.0],
+   "at": [-106.0, 116.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [34.0, 11.0],
+   "at": [-128.0, 116.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [34.0, 11.0],
+   "at": [-150.0, 116.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [34.0, 11.0],
+   "at": [-172.0, 116.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [46.0, 14.0],
+   "at": [-132.0, 166.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack_small",
+   "film_size": [16.0, 8.0],
+   "at": [-192.0, 62.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "hall",
+   "film_size": [44.0, 24.0],
+   "at": [142.0, -148.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "hall",
+   "film_size": [54.0, 26.0],
+   "at": [171.0, 8.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [38.0, 12.0],
+   "at": [30.0, 172.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack",
+   "film_size": [26.0, 10.0],
+   "at": [-14.0, 172.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "barrack_small",
+   "film_size": [24.0, 9.0],
+   "at": [-170.0, -170.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "pumphouse",
+   "at": [71.0, 40.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "launcher",
+   "model": "launcher",
+   "at": [-320.0, -120.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "launcher",
+   "model": "launcher",
+   "at": [-280.0, 95.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "launcher",
+   "model": "launcher",
+   "at": [-330.0, -190.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "loader",
+   "model": "loader",
+   "at": [-305.0, -137.0, 0.05],
+   "turn": 168.0
+  },
+  {
+   "file": "loader",
+   "model": "loader",
+   "at": [-266.0, 99.0, 0.02],
+   "turn": 95.0
+  },
+  {
+   "file": "loader",
+   "model": "loader",
+   "at": [-315.0, -188.0, 0.02],
+   "turn": 80.0
+  },
+  {
+   "file": "radar",
+   "model": "radar",
+   "at": [-301.0, -89.0, 0.03],
+   "turn": 150.0
+  },
+  {
+   "file": "command_post",
+   "model": "cabin",
+   "at": [-286.0, -108.0, 0.0],
+   "turn": -98.0
+  },
+  {
+   "file": "base_gear",
+   "model": "net",
+   "at": [-286.0, -108.0, 0.0],
+   "turn": -98.0
+  },
+  {
+   "file": "command_post",
+   "model": "genset",
+   "at": [-288.0, -122.0, 0.0],
+   "turn": -160.0
+  },
+  {
+   "file": "base_gear",
+   "model": "cables",
+   "at": [-320.0, -120.0, 0.06],
+   "turn": 0.0
+  },
+  {
+   "file": "command_post",
+   "model": "genset",
+   "at": [-267.0, 88.0, 0.0],
+   "turn": 40.0
+  },
+  {
+   "file": "command_post",
+   "model": "genset",
+   "at": [-317.0, -197.0, 0.0],
+   "turn": 40.0
+  },
+  {
+   "file": "base_gear",
+   "model": "gun_ring",
+   "at": [-101.0, -41.5, 0.0],
+   "turn": 160.0
+  },
+  {
+   "file": "base_gear",
+   "model": "gun_ring",
+   "at": [-30.0, 119.0, 0.0],
+   "turn": -110.0
+  },
+  {
+   "file": "base_gear",
+   "model": "gun_ring",
+   "at": [158.0, -88.0, 0.0],
+   "turn": 30.0
+  },
+  {
+   "file": "flak",
+   "model": "flak",
+   "at": [-101.0, -41.5, 0.0],
+   "turn": -160.0
+  },
+  {
+   "file": "flak",
+   "model": "flak",
+   "at": [-30.0, 119.0, 0.0],
+   "turn": -110.0
+  },
+  {
+   "file": "flak",
+   "model": "flak",
+   "at": [158.0, -88.0, 0.0],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates_big",
+   "at": [-97.8, -33.9, 0.0],
+   "turn": 12.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates_big",
+   "at": [-37.5, 117.0, 0.0],
+   "turn": 80.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates_big",
+   "at": [165.5, -87.0, 0.0],
+   "turn": 100.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates_big",
+   "at": [-314.0, -135.0, 0.05],
+   "turn": 15.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates_big",
+   "at": [-148.9, -114.1, 0.0],
+   "turn": 35.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-212.5, 200.0, 0.0],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-212.5, 200.1, 2.52],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-212.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-212.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-207.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-207.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-202.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-202.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-197.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-197.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-192.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-192.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-187.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-187.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-182.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-182.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-177.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-177.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-172.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-172.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-167.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-167.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-162.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-162.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-157.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-157.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-152.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-152.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-147.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-147.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-142.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-142.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-137.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-137.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-132.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-132.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-127.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-127.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-122.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-122.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-117.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-117.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-112.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-112.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-107.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-107.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-102.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-102.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-97.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-97.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-92.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-92.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-87.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-87.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-82.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-82.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-77.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-77.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-72.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-72.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-67.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-67.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-62.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-62.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-57.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-57.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-52.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-52.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-47.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-47.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-42.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-42.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-37.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-37.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-32.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-32.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-27.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-27.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-22.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-22.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-17.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-17.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-12.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-12.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-7.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-7.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-2.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-2.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [2.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [2.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [7.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [7.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [12.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [12.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [17.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [17.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [22.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [22.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [27.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [27.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [32.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [32.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [37.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [37.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [42.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [42.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [47.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [47.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [52.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [52.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [57.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [57.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [62.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [62.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [67.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [67.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [72.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [72.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [77.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [77.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [82.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [82.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [87.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [87.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [92.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [92.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [97.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [97.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [102.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [102.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [107.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [107.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [112.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [112.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [117.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [117.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [122.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [122.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [127.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [127.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [132.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [132.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [137.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [137.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [142.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [142.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [147.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [147.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [152.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [152.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [157.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [157.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [162.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [162.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [167.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [167.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [172.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [172.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [177.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [177.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [182.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [182.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [187.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [187.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [192.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [192.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [197.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [197.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [202.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [202.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [207.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [207.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [212.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [212.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [217.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [217.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [222.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [222.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [227.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [227.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [232.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [232.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [237.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [237.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [242.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [242.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [247.5, 200.0, -0.02],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [247.5, 200.0, 2.5],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 197.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 197.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 192.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 192.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 187.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 187.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 182.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 182.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 177.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 177.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 172.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 172.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 167.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 167.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 162.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 162.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 157.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 157.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 152.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 152.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 147.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 147.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 142.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 142.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 137.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 137.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 132.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 132.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 127.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 127.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 122.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 122.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 117.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 117.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 112.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 112.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 107.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 107.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 102.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 102.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 97.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 97.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 92.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 92.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 87.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 87.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 82.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 82.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 77.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 77.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 72.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 72.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 67.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 67.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 62.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 62.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 57.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 57.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 52.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 52.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 47.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 47.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 42.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 42.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 37.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 37.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 32.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 32.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 27.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 27.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 22.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 22.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 17.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 17.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 12.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 12.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 7.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 7.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, 2.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, 2.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -2.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -2.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -7.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -7.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -12.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -12.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -17.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -17.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -22.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -22.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -27.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -27.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -32.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -32.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -37.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -37.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -42.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -42.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -47.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -47.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -52.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -52.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -57.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -57.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -62.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -62.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -67.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -67.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -72.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -72.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -77.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -77.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -82.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -82.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -87.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -87.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -92.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -92.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -97.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -97.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -102.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -102.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -107.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -107.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -112.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -112.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -117.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -117.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -122.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -122.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -127.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -127.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -132.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -132.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -137.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -137.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -142.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -142.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -147.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -147.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -152.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -152.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -157.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -157.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -162.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -162.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -167.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -167.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -172.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -172.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -177.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -177.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -182.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -182.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -187.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -187.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -192.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -192.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -197.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -197.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [250.0, -202.5, -0.02],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [250.0, -202.5, 2.5],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [247.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [247.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [242.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [242.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [237.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [237.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [232.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [232.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [227.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [227.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [222.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [222.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [217.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [217.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [212.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [212.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [207.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [207.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [202.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [202.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [197.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [197.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [192.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [192.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [187.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [187.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [182.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [182.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [177.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [177.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [172.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [172.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [167.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [167.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [162.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [162.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [157.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [157.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [152.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [152.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [147.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [147.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [142.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [142.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [137.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [137.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [132.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [132.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [127.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [127.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [122.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [122.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [117.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [117.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [112.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [112.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [107.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [107.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [102.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [102.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [97.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [97.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [92.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [92.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [87.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [87.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [82.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [82.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [77.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [77.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [72.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [72.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [67.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [67.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [62.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [62.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [57.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [57.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [52.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [52.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [47.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [47.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [42.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [42.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [37.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [37.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [32.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [32.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [27.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [27.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [22.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [22.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [17.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [17.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [12.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [12.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [7.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [7.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [2.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [2.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-2.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-2.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-7.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-7.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-12.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-12.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-17.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-17.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-22.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-22.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-27.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-27.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-32.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-32.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-37.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-37.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-42.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-42.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-47.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-47.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-52.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-52.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-57.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-57.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-62.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-62.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-67.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-67.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-72.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-72.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-77.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-77.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-82.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-82.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-87.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-87.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-92.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-92.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-97.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-97.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-102.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-102.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-107.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-107.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-112.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-112.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-117.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-117.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-122.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-122.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-127.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-127.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-132.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-132.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-137.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-137.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-142.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-142.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-147.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-147.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-152.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-152.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-157.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-157.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-162.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-162.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-167.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-167.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-172.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-172.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-177.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-177.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-182.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-182.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-187.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-187.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-192.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-192.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-197.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-197.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-202.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-202.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-207.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-207.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-212.5, -205.0, -0.02],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-212.5, -205.0, 2.5],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -202.47, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -202.47, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -197.4, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -197.4, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -192.33, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -192.33, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -187.26, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -187.26, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -182.19, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -182.19, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -177.12, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -177.12, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -172.05, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -172.05, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -166.98, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -166.98, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -161.91, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -161.91, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -156.84, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -156.84, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -151.78, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -151.78, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -146.71, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -146.71, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -141.64, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -141.64, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -136.57, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -136.57, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -131.5, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -131.5, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -126.43, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -126.43, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -121.36, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -121.36, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -116.29, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -116.29, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -111.22, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -111.22, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -106.16, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -106.16, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -101.09, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -101.09, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -96.02, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -96.02, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -90.95, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -90.95, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -85.88, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -85.88, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -80.81, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -80.81, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -75.74, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -75.74, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -70.67, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -70.67, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -65.6, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -65.6, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -60.53, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -60.53, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -40.52, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -40.52, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -35.56, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -35.56, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -30.6, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -30.6, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -25.64, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -25.64, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -20.68, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -20.68, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -15.72, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -15.72, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -10.77, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -10.77, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -5.81, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -5.81, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, -0.85, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, -0.85, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 4.11, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 4.11, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 9.07, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 9.07, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 14.03, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 14.03, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 18.99, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 18.99, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 23.95, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 23.95, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 28.91, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 28.91, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 33.87, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 33.87, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 38.83, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 38.83, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 43.79, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 43.79, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 48.74, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 48.74, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 53.7, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 53.7, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 58.66, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 58.66, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 63.62, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 63.62, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 68.58, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 68.58, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 73.54, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 73.54, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 78.5, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 78.5, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 83.46, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 83.46, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 88.42, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 88.42, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 93.38, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 93.38, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 98.34, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 98.34, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 103.3, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 103.3, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 108.26, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 108.26, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 113.21, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 113.21, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 118.17, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 118.17, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 123.13, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 123.13, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 128.09, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 128.09, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 133.05, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 133.05, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 138.01, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 138.01, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 142.97, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 142.97, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 147.93, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 147.93, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 152.89, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 152.89, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 157.85, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 157.85, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 162.81, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 162.81, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 167.77, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 167.77, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 172.72, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 172.72, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 177.68, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 177.68, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 182.64, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 182.64, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 187.6, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 187.6, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 192.56, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 192.56, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "fence",
+   "at": [-215.0, 197.52, -0.02],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "razor_wire",
+   "at": [-215.0, 197.52, 2.5],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [-206.0, -26.0, 0.0],
+   "turn": -180.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [-208.0, 193.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [243.0, 193.0, 0.0],
+   "turn": -180.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [243.0, -198.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [-208.0, -198.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [18.0, -198.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "tower",
+   "at": [243.0, 20.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "guardhouse",
+   "at": [-205.5, -36.8, 0.06],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "barrier",
+   "at": [-209.5, -44.0, 0.08],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "gate_right",
+   "at": [-215.0, -43.6, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "gate_left",
+   "at": [-215.0, -57.4, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-229.0, -45.5, 0.05],
+   "turn": 86.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-229.0, -48.6, 0.05],
+   "turn": 88.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-240.0, -54.0, 0.05],
+   "turn": 85.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-240.0, -51.0, 0.05],
+   "turn": 87.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-251.0, -44.0, 0.05],
+   "turn": 86.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-251.0, -47.0, 0.05],
+   "turn": 87.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, -44.0, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, -40.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, -37.4, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, -34.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 18.0, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 21.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 24.6, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 27.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 31.2, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 34.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 37.8, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 41.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-76.5, 44.4, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-110.0, -49.2, 0.05],
+   "turn": -4.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-106.7, -49.43, 0.05],
+   "turn": -4.0
+  },
+  {
+   "file": "base_gear",
+   "model": "jersey",
+   "at": [-103.4, -49.66, 0.05],
+   "turn": -4.0
+  },
+  {
+   "file": "base_gear",
+   "model": "stop_sign",
+   "at": [-219.0, -42.2, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "stop_sign",
+   "at": [-94.0, -50.5, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "stop_sign",
+   "at": [-89.8, 139.0, 0.0],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "board",
+   "at": [-196.0, -41.6, 0.0],
+   "turn": -86.0
+  },
+  {
+   "file": "base_gear",
+   "model": "board",
+   "at": [-91.5, -47.5, 0.0],
+   "turn": -86.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-215.4, -20.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-215.4, -90.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-215.4, -140.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-215.4, 30.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-215.4, 80.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-215.4, 130.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-160.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-100.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [-40.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [20.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [80.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [140.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "area_sign",
+   "at": [200.0, -205.4, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flagpole",
+   "at": [-36.0, -7.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flagpole",
+   "at": [-36.0, 0.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flagpole",
+   "at": [-36.0, 7.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-74.0, -50.5, 0.0],
+   "turn": 45.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-32.0, -52.0, 0.0],
+   "turn": -30.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-74.0, 58.0, 0.0],
+   "turn": 135.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-200.0, -61.0, 0.0],
+   "turn": 100.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [4.0, -118.0, 0.0],
+   "turn": -160.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [118.0, -118.0, 0.0],
+   "turn": 150.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [40.0, 48.0, 0.0],
+   "turn": 40.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [102.0, 110.0, 0.0],
+   "turn": 130.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [150.0, 44.0, 0.0],
+   "turn": 160.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-104.0, 60.0, 0.0],
+   "turn": 60.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-176.0, 34.0, 0.0],
+   "turn": 100.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [-296.0, -86.0, 0.0],
+   "turn": 120.0
+  },
+  {
+   "file": "base_gear",
+   "model": "flood_light",
+   "at": [200.0, 118.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "fuel_tank",
+   "at": [58.0, 66.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "fuel_tank",
+   "at": [84.0, 66.0, 0.1],
+   "turn": 80.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "fuel_tank",
+   "at": [58.0, 92.0, 0.1],
+   "turn": 160.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "fuel_tank",
+   "at": [84.0, 92.0, 0.1],
+   "turn": -120.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "depot_tank",
+   "at": [-50.0, 76.0, 0.1],
+   "turn": 62.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "depot_tank",
+   "at": [-39.0, 82.0, 0.1],
+   "turn": 62.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "depot_tank",
+   "at": [-61.0, 71.0, 0.1],
+   "turn": 62.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "depot_tank",
+   "at": [-44.0, 90.0, 0.1],
+   "turn": 62.0
+  },
+  {
+   "file": "lorry",
+   "model": "fuel_lorry",
+   "at": [28.0, -62.0, 0.12],
+   "turn": -176.0
+  },
+  {
+   "file": "lorry",
+   "model": "fuel_lorry",
+   "at": [44.0, -66.0, 0.12],
+   "turn": 176.0
+  },
+  {
+   "file": "lorry",
+   "model": "fuel_lorry",
+   "at": [108.0, 40.0, 0.1],
+   "turn": 90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "shelter",
+   "at": [30.0, -128.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "shelter",
+   "at": [66.0, -128.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [-128.0, -49.8, 0.08],
+   "turn": 176.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "hide": [
+    "lorry_canvas"
+   ],
+   "at": [14.0, -170.0, 0.06],
+   "turn": 90.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [-116.0, -50.6, 0.08],
+   "turn": 176.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [-227.0, -54.0, 0.08],
+   "turn": -4.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [-60.0, 34.0, 0.1],
+   "turn": 92.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [-60.0, 45.0, 0.1],
+   "turn": 88.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [20.0, -170.0, 0.06],
+   "turn": 91.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [26.0, -170.0, 0.06],
+   "turn": 89.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [32.0, -170.0, 0.06],
+   "turn": 90.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [44.0, -170.0, 0.06],
+   "turn": 90.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [50.0, -169.0, 0.06],
+   "turn": 90.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [120.8, -20.0, 0.08],
+   "turn": 90.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "at": [148.0, 27.0, 0.06],
+   "turn": 178.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "hide": [
+    "lorry_canvas"
+   ],
+   "at": [38.0, -170.5, 0.06],
+   "turn": 90.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "hide": [
+    "lorry_canvas"
+   ],
+   "at": [56.0, -170.0, 0.06],
+   "turn": 91.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "hide": [
+    "lorry_canvas"
+   ],
+   "at": [150.0, -8.0, 0.06],
+   "turn": 2.0
+  },
+  {
+   "file": "lorry",
+   "model": "lorry",
+   "hide": [
+    "lorry_canvas"
+   ],
+   "at": [-66.0, -30.0, 0.06],
+   "turn": 85.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [-88.0, -57.4, 0.06],
+   "turn": 172.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [20.0, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [25.2, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [30.4, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [35.6, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [40.8, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [56.0, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [61.2, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [66.4, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [71.6, -128.0, 0.05],
+   "turn": -90.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [72.0, -160.0, 0.05],
+   "turn": 60.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [84.0, -158.0, 0.05],
+   "turn": 75.0
+  },
+  {
+   "file": "tank",
+   "model": "tank",
+   "at": [60.0, -96.0, 0.05],
+   "turn": 100.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-58.0, 14.0, 0.1],
+   "turn": 0.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-58.0, 18.0, 0.1],
+   "turn": 2.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-58.0, 22.0, 0.1],
+   "turn": -2.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-58.0, -18.0, 0.1],
+   "turn": 1.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-200.0, -43.0, 0.1],
+   "turn": 176.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-280.0, -98.0, 0.1],
+   "turn": 140.0
+  },
+  {
+   "file": "jeep",
+   "model": "jeep",
+   "at": [-118.0, 72.0, 0.1],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [206.0, -40.0, 0.06],
+   "turn": 179.6
+  },
+  {
+   "file": "base_gear",
+   "model": "container_red",
+   "at": [206.0, -36.9, 0.06],
+   "turn": -179.4
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [206.0, -33.8, 0.06],
+   "turn": 0.9
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [212.7, -40.0, 0.06],
+   "turn": -179.6
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [212.7, -40.0, 2.66],
+   "turn": -0.3
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [212.7, -36.9, 0.06],
+   "turn": -0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [212.7, -36.9, 2.66],
+   "turn": -179.9
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [212.7, -33.8, 0.06],
+   "turn": -179.5
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [212.7, -33.8, 2.66],
+   "turn": -0.3
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [219.4, -40.0, 0.06],
+   "turn": -0.5
+  },
+  {
+   "file": "base_gear",
+   "model": "container_red",
+   "at": [219.4, -36.9, 0.06],
+   "turn": -179.8
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [219.4, -36.9, 2.66],
+   "turn": -179.9
+  },
+  {
+   "file": "base_gear",
+   "model": "container_red",
+   "at": [219.4, -33.8, 0.06],
+   "turn": -1.1
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [219.4, -33.8, 2.66],
+   "turn": 0.7
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [226.1, -40.0, 0.06],
+   "turn": -178.9
+  },
+  {
+   "file": "base_gear",
+   "model": "container_red",
+   "at": [226.1, -40.0, 2.66],
+   "turn": -179.2
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [226.1, -36.9, 0.06],
+   "turn": 0.6
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [226.1, -36.9, 2.66],
+   "turn": -180.0
+  },
+  {
+   "file": "base_gear",
+   "model": "container",
+   "at": [226.1, -33.8, 0.06],
+   "turn": 0.1
+  },
+  {
+   "file": "base_buildings",
+   "model": "bunker",
+   "at": [226.0, 88.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "bunker",
+   "at": [226.0, 114.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "bunker",
+   "at": [226.0, 140.0, 0.0],
+   "turn": -90.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "water_tower",
+   "at": [-196.0, 100.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "mast",
+   "at": [4.0, 190.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_buildings",
+   "model": "radar_tower",
+   "at": [62.0, 158.0, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "nest",
+   "at": [-146.5, -109.5, 0.0],
+   "turn": 38.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-38.0, -49.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-45.2, -49.7, 0.0],
+   "turn": 1.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-30.5, 60.0, 0.0],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-293.0, -103.0, 0.0],
+   "turn": 85.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-200.0, -66.0, 0.0],
+   "turn": 4.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-193.0, -65.6, 0.0],
+   "turn": 3.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [100.0, -76.0, 0.0],
+   "turn": 3.0
+  },
+  {
+   "file": "base_gear",
+   "model": "baskets",
+   "at": [-128.0, -20.0, 0.0],
+   "turn": 60.0
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-64.0, -44.0, 0.06],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [118.0, -170.0, 0.05],
+   "turn": 20.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [-66.0, 27.0, 0.1],
+   "turn": 5.0
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-64.0, 64.0, 0.05],
+   "turn": 25.7
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-32.0, 66.0, 0.05],
+   "turn": -34.8
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [112.0, -128.0, 0.05],
+   "turn": -177.3
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-108.0, -36.0, 0.05],
+   "turn": -107.5
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-293.0, -129.0, 0.05],
+   "turn": 79.2
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [128.0, -112.0, 0.05],
+   "turn": 87.8
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-184.0, -160.0, 0.05],
+   "turn": 4.3
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [104.0, -48.0, 0.05],
+   "turn": 123.6
+  },
+  {
+   "file": "base_gear",
+   "model": "barrels",
+   "at": [-141.0, -114.5, 0.05],
+   "turn": 96.1
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [112.0, -180.0, 0.03],
+   "turn": 152.4
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [124.0, -124.0, 0.03],
+   "turn": 135.7
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [-116.0, -34.0, 0.03],
+   "turn": -59.6
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [-326.0, -134.0, 0.03],
+   "turn": -39.1
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [-184.0, 46.0, 0.03],
+   "turn": 63.1
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [150.0, 50.0, 0.03],
+   "turn": 142.7
+  },
+  {
+   "file": "base_gear",
+   "model": "pile",
+   "at": [-136.0, -118.0, 0.03],
+   "turn": 59.8
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [-33.0, -44.0, 0.05],
+   "turn": -121.3
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [110.0, -152.0, 0.05],
+   "turn": -9.1
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [218.0, 82.0, 0.05],
+   "turn": 72.7
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [218.0, 146.0, 0.05],
+   "turn": -84.1
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [-298.0, -117.0, 0.05],
+   "turn": 108.0
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [150.0, -28.0, 0.05],
+   "turn": 4.8
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [-108.0, -45.0, 0.05],
+   "turn": -84.9
+  },
+  {
+   "file": "base_gear",
+   "model": "crates",
+   "at": [210.0, 100.0, 0.05],
+   "turn": 123.1
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall_sign",
+   "at": [44.9, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [50.7, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall_sign",
+   "at": [56.5, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [62.3, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall_sign",
+   "at": [68.1, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [73.9, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall_sign",
+   "at": [79.7, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [85.5, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall_sign",
+   "at": [91.3, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [97.1, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [44.9, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [50.7, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [56.5, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [62.3, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [68.1, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [73.9, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [79.7, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [85.5, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [91.3, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [97.1, 108.2, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [44.9, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [50.7, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [56.5, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [62.3, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [68.1, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [73.9, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [79.7, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [85.5, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [91.3, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [97.1, 79.0, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 52.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 58.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 64.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 70.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 76.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 81.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 87.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 93.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 99.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [41.8, 105.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 52.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 58.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 64.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 70.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 76.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 81.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 87.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 93.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 99.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [100.2, 105.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 52.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 58.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 64.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 70.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 76.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 81.9, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 87.7, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 93.5, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 99.3, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_wall",
+   "at": [71.0, 105.1, 0.05],
+   "turn": 90.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_pipe",
+   "at": [68.3, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "basin_pipe",
+   "at": [70.1, 49.8, 0.05],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [-215, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [-175, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [-135, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [-95, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [-55, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [-15, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [25, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole",
+   "at": [65, -115.5, 0.0],
+   "turn": 0.0
+  },
+  {
+   "file": "base_gear",
+   "model": "power_pole_box",
+   "at": [105, -115.5, 0.0],
+   "turn": 0.0
+  }
+ ],
+ "soldiers": [
+  {
+   "name": "tower0",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-207.02, -25.75, 7.36],
+   "turn": 166.2
+  },
+  {
+   "name": "tower1",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-208.9, 193.54, 7.36],
+   "turn": 149.0
+  },
+  {
+   "name": "tower2",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [243.97, 193.41, 7.36],
+   "turn": 22.9
+  },
+  {
+   "name": "tower3",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [243.92, -198.5, 7.36],
+   "turn": -28.6
+  },
+  {
+   "name": "tower4",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-208.9, -198.54, 7.36],
+   "turn": -149.0
+  },
+  {
+   "name": "tower5",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [17.97, -199.05, 7.36],
+   "turn": -91.7
+  },
+  {
+   "name": "tower6",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [244.05, 20.0, 7.36],
+   "turn": 0.0
+  },
+  {
+   "name": "gate0",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-208.5, -45.2, 0.08],
+   "turn": -180.0
+  },
+  {
+   "name": "gate1",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-205.4, -34.6, 0.08],
+   "turn": 160.4
+  },
+  {
+   "name": "file0",
+   "kit": "officer",
+   "clip": "stand",
+   "at": [-33.5, -12.8, 0.08],
+   "turn": 90.0
+  },
+  {
+   "name": "file1",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-33.25, -15.5, 0.08],
+   "turn": 90.0
+  },
+  {
+   "name": "file2",
+   "kit": "signaller",
+   "clip": "stand",
+   "at": [-33.5, -18.2, 0.08],
+   "turn": 90.0
+  },
+  {
+   "name": "file3",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-33.25, -20.9, 0.08],
+   "turn": 90.0
+  },
+  {
+   "name": "post0",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-47.0, 16.8, 0.08],
+   "turn": -90.0
+  },
+  {
+   "name": "post1",
+   "kit": "tanker",
+   "clip": "stand",
+   "at": [-62.87, -7.0, 0.08],
+   "turn": 8.0
+  },
+  {
+   "name": "post2",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-33.2, 38.25, 0.08],
+   "turn": 178.0
+  },
+  {
+   "name": "post3",
+   "kit": "gunner",
+   "clip": "stand",
+   "at": [-80.4, 23.76, 0.08],
+   "turn": -60.0
+  },
+  {
+   "name": "work0",
+   "kit": "officer",
+   "clip": "shout",
+   "at": [-52.6, 12.4, 0.08],
+   "turn": 40.1
+  },
+  {
+   "name": "work1",
+   "kit": "tanker",
+   "clip": "stand",
+   "at": [-51.2, 13.6, 0.08],
+   "turn": -137.5
+  },
+  {
+   "name": "work2",
+   "kit": "signaller",
+   "clip": "radio",
+   "at": [-53.2, 14.3, 0.08],
+   "turn": -45.8
+  },
+  {
+   "name": "work3",
+   "kit": "gunner",
+   "clip": "ready",
+   "at": [-57.6, 41.2, 0.08],
+   "turn": 166.2
+  },
+  {
+   "name": "work4",
+   "kit": "rifleman",
+   "clip": "kneel",
+   "at": [-59.0, 39.8, 0.08],
+   "turn": 97.4
+  },
+  {
+   "name": "work5",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-41.5, -9.6, 0.08],
+   "turn": 160.4
+  },
+  {
+   "name": "work6",
+   "kit": "rifleman",
+   "clip": "stand",
+   "at": [-43.0, -9.0, 0.08],
+   "turn": -17.2
+  },
+  {
+   "name": "work7",
+   "kit": "tanker",
+   "clip": "ready",
+   "at": [-85.0, -53.6, 0.08],
+   "turn": -108.9
+  },
+  {
+   "name": "work8",
+   "kit": "tanker",
+   "clip": "stand",
+   "at": [-91.6, -53.9, 0.08],
+   "turn": -51.6
+  },
+  {
+   "name": "crew0",
+   "kit": "gunner",
+   "clip": "ready",
+   "at": [-291.8, -110.2, 0.08],
+   "turn": 0.0
+  },
+  {
+   "name": "crew1",
+   "kit": "tanker",
+   "clip": "ready",
+   "at": [-292.4, -108.6, 0.08],
+   "turn": 0.0
+  },
+  {
+   "name": "crew2",
+   "kit": "rifleman",
+   "clip": "aim_sky",
+   "at": [-329.8, -102.0, 0.08],
+   "turn": -180.0
+  },
+  {
+   "name": "chief",
+   "kit": "officer",
+   "clip": "shout",
+   "at": [-327.2, -108.8, 0.08],
+   "turn": 169.0
+  },
+  {
+   "name": "caller",
+   "kit": "signaller",
+   "clip": "radio",
+   "at": [-329.4, -107.1, 0.08],
+   "turn": 149.0
+  },
+  {
+   "name": "load0",
+   "kit": "rifleman",
+   "clip": "aim_sky",
+   "at": [-307.6, -134.2, 0.08],
+   "turn": 171.9
+  },
+  {
+   "name": "load1",
+   "kit": "tanker",
+   "clip": "ready",
+   "at": [-310.2, -133.4, 0.08],
+   "turn": 166.2
+  },
+  {
+   "name": "box0",
+   "kit": "gunner",
+   "clip": "kneel",
+   "at": [-313.8, -133.2, 0.08],
+   "turn": 149.0
+  },
+  {
+   "name": "net0",
+   "kit": "rifleman",
+   "clip": "aim_sky",
+   "at": [-294.0, -103.5, 0.08],
+   "turn": 171.9
+  },
+  {
+   "name": "gunner0left",
+   "kit": "gunner",
+   "clip": "gunner_left",
+   "at": [-100.24, -42.07, 0.685],
+   "turn": -160.0
+  },
+  {
+   "name": "gunner0right",
+   "kit": "gunner",
+   "clip": "gunner_right",
+   "at": [-100.78, -40.57, 0.685],
+   "turn": -160.0
+  },
+  {
+   "name": "gunner1left",
+   "kit": "gunner",
+   "clip": "gunner_left",
+   "at": [-29.07, 119.22, 0.685],
+   "turn": -110.0
+  },
+  {
+   "name": "gunner1right",
+   "kit": "gunner",
+   "clip": "gunner_right",
+   "at": [-30.57, 119.76, 0.685],
+   "turn": -110.0
+  },
+  {
+   "name": "gunner2left",
+   "kit": "gunner",
+   "clip": "gunner_left",
+   "at": [158.52, -88.8, 0.685],
+   "turn": -180.0
+  },
+  {
+   "name": "gunner2right",
+   "kit": "gunner",
+   "clip": "gunner_right",
+   "at": [158.52, -87.2, 0.685],
+   "turn": -180.0
+  }
+ ],
+ "roads": [
+  {
+   "name": "Road0",
+   "at": [-190, -52],
+   "length": 330,
+   "width": 11,
+   "turn": -4,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road1",
+   "at": [-20, -62.5],
+   "length": 90,
+   "width": 11,
+   "turn": 0,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road2",
+   "at": [120, -58],
+   "length": 190,
+   "width": 9,
+   "turn": 3,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road3",
+   "at": [-85, 60],
+   "length": 232,
+   "width": 7.5,
+   "turn": 90,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road4",
+   "at": [121, 44],
+   "length": 196,
+   "width": 7.5,
+   "turn": 90,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road5",
+   "at": [18, 144],
+   "length": 213,
+   "width": 7.5,
+   "turn": 0,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road6",
+   "at": [168, 112],
+   "length": 100,
+   "width": 7,
+   "turn": 0,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road7",
+   "at": [214, 114],
+   "length": 84,
+   "width": 7,
+   "turn": 90,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Road8",
+   "at": [60, -88],
+   "length": 58,
+   "width": 8,
+   "turn": 90,
+   "surface": "asphalt"
+  },
+  {
+   "name": "Yard",
+   "at": [-52, 0],
+   "length": 42,
+   "width": 122,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Around",
+   "at": [0, 0],
+   "length": 60,
+   "width": 76,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Farm",
+   "at": [71, 79],
+   "length": 60,
+   "width": 60,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Motor",
+   "at": [62, -150],
+   "length": 118,
+   "width": 66,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Helipad",
+   "at": [-150, 20],
+   "length": 28,
+   "width": 28,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Parade",
+   "at": [-128, 74],
+   "length": 52,
+   "width": 24,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Store",
+   "at": [166, 8],
+   "length": 70,
+   "width": 62,
+   "turn": 90,
+   "surface": "concrete"
+  },
+  {
+   "name": "Gate",
+   "at": [-206, -47],
+   "length": 24,
+   "width": 20,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Depot",
+   "at": [-50, 80],
+   "length": 40,
+   "width": 38,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Pad0",
+   "at": [-320.0, -120.0],
+   "length": 30,
+   "width": 26,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Pad1",
+   "at": [-280.0, 95.0],
+   "length": 26,
+   "width": 22,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Pad2",
+   "at": [-330.0, -190.0],
+   "length": 26,
+   "width": 22,
+   "turn": 0,
+   "surface": "concrete"
+  },
+  {
+   "name": "Track0",
+   "at": [-326, -80],
+   "length": 78,
+   "width": 8,
+   "turn": 88,
+   "surface": "beaten earth"
+  },
+  {
+   "name": "Track1",
+   "at": [-280, 20],
+   "length": 130,
+   "width": 7,
+   "turn": 90,
+   "surface": "beaten earth"
+  },
+  {
+   "name": "Track2",
+   "at": [-330, -158],
+   "length": 52,
+   "width": 7,
+   "turn": 92,
+   "surface": "beaten earth"
+  },
+  {
+   "name": "Site0",
+   "at": [-302, -104],
+   "length": 44,
+   "width": 52,
+   "turn": 0,
+   "surface": "beaten earth"
+  }
+ ],
+ "earth_walls": [
+  {
+   "line": [
+    [-331.4, -145.9],
+    [-326.1, -149.4],
+    [-320.4, -151.9],
+    [-314.3, -153.5],
+    [-308.1, -154.0],
+    [-301.8, -153.5],
+    [-295.7, -152.0],
+    [-290.0, -149.5],
+    [-284.7, -146.0],
+    [-280.1, -141.8],
+    [-276.2, -136.8],
+    [-273.2, -131.3],
+    [-271.2, -125.4],
+    [-270.1, -119.2],
+    [-270.1, -112.9],
+    [-271.1, -106.7],
+    [-273.2, -100.8],
+    [-276.1, -95.3],
+    [-280.0, -90.3],
+    [-284.6, -86.1]
+   ],
+   "height": 2.6
+  },
+  {
+   "line": [
+    [-269.0, 75.9],
+    [-264.6, 79.3],
+    [-261.2, 83.7],
+    [-258.9, 88.7],
+    [-258.0, 94.2],
+    [-258.5, 99.7],
+    [-260.4, 104.9],
+    [-263.5, 109.5],
+    [-267.6, 113.2],
+    [-272.6, 115.7],
+    [-278.0, 116.9],
+    [-283.5, 116.7],
+    [-288.8, 115.1],
+    [-293.6, 112.3],
+    [-297.5, 108.4],
+    [-300.3, 103.6],
+    [-301.8, 98.2],
+    [-301.9, 92.7],
+    [-300.6, 87.3],
+    [-298.0, 82.4]
+   ],
+   "height": 2.4
+  },
+  {
+   "line": [
+    [-349.1, -201.0],
+    [-346.6, -204.4],
+    [-343.5, -207.4],
+    [-339.9, -209.6],
+    [-336.0, -211.2],
+    [-331.8, -211.9],
+    [-327.6, -211.9],
+    [-323.4, -211.0],
+    [-319.5, -209.3],
+    [-316.0, -207.0],
+    [-313.0, -204.0],
+    [-310.7, -200.5],
+    [-309.0, -196.6],
+    [-308.1, -192.4],
+    [-308.1, -188.2],
+    [-308.8, -184.0],
+    [-310.4, -180.1],
+    [-312.6, -176.5],
+    [-315.6, -173.4],
+    [-319.0, -170.9]
+   ],
+   "height": 2.4
+  },
+  {
+   "line": [
+    [204.0, 101.0],
+    [246.0, 101.0]
+   ],
+   "height": 2.8
+  },
+  {
+   "line": [
+    [204.0, 127.0],
+    [246.0, 127.0]
+   ],
+   "height": 2.8
+  },
+  {
+   "line": [
+    [204.0, 154.0],
+    [246.0, 154.0]
+   ],
+   "height": 2.6
+  },
+  {
+   "line": [
+    [204.0, 74.0],
+    [246.0, 74.0]
+   ],
+   "height": 2.6
+  },
+  {
+   "line": [
+    [-74.0, 62.0],
+    [-74.0, 101.0],
+    [-28.0, 101.0]
+   ],
+   "height": 1.5
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "The Last Tram",
+  "brief": {
+    "goal": "A tired tram makes its last trip of the night through wet streets and is met by the person who built it.",
+    "must_be_right": "The tram: proportions, wheels, doors, the way it leans into a bend",
+    "looks_right": "Night scenes in Drive, the wet streets of Blade Runner 2049",
+    "music": "Slow solo cello, no beat, no singing",
+    "voices": "none",
+    "effects": "real and close: rain, steel wheels, a bell",
+    "hated": "trailer drums, whispering, comic sound effects",
+    "runs_on": "Windows and Mac, film only",
+    "allowed": "free downloads with a list, no uploads, no money"
+  },
+  "fps": 24,
+  "size": [1920, 804],
+  "bpm": 60,
+  "beds": [
+    {"name": "rain on the street", "from": 0, "to": 22},
+    {"name": "tram motor and wheels", "from": 1, "to": 17.5},
+    {"name": "sleeping city", "from": 0, "to": 22}
+  ],
+  "scenes": [
+    {
+      "id": 1, "name": "Last trip", "start": 0, "length": 6,
+      "action": "Rain. The tram comes round the corner with one weak headlight and wakes the puddles.",
+      "picture": [["horizon", 27], ["box", 0, 4, 24, 26, "houses"], ["box", 70, 0, 30, 29, "houses"], ["hero", 36, 15, 24, 15, "tram"], ["light", 38, 25, 1.6], ["move", 58, 35, 40, 39]],
+      "camera": {"from": [0, -14, 0.5], "to": [0, -9, 0.6], "look_at": "tram", "lens_mm": 50, "words": "Low above the wet rails, glides slowly towards the tram"},
+      "light": "One street lamp behind the tram, headlight in the puddles",
+      "join": "The headlight fills the picture and becomes the lamp inside the tram",
+      "sound": {"hits": [{"t": 3.0, "name": "wheels sing in the bend", "tail": 2.5}], "voice": "none", "music": "one long low note"},
+      "items": ["tram", "street"]
+    },
+    {
+      "id": 2, "name": "Nobody on board", "start": 6, "length": 5,
+      "action": "Empty seats swing with the bend. A forgotten umbrella rolls along the floor.",
+      "picture": [["horizon", 33], ["box", 6, 8, 14, 25, "seats"], ["box", 80, 8, 14, 25, "seats"], ["hero", 44, 31, 14, 2.5, "umbrella"], ["light", 50, 5, 2], ["move", 40, 37, 64, 37]],
+      "camera": {"from": [0, -3, 1.1], "to": [0, 2, 0.5], "look_at": "umbrella", "lens_mm": 28, "words": "Follows the umbrella along the floor"},
+      "light": "Warm ceiling lamps, street lamps pass from left to right",
+      "join": "The umbrella rolls to the door, the door opens, we go out with the light",
+      "sound": {"hits": [{"t": 1.0, "name": "umbrella against a seat", "tail": 0.8}, {"t": 4.0, "name": "doors open, air", "tail": 1.6}], "voice": "none", "music": "the tune begins"},
+      "items": ["tram", "umbrella"]
+    },
+    {
+      "id": 3, "name": "The builder", "start": 11, "length": 7,
+      "action": "Someone old stands at the stop and lays a hand on the wet steel. The tram becomes quiet.",
+      "picture": [["horizon", 30], ["hero", 0, 7, 58, 25, "tram"], ["person", 68, 12, 20, "builder"], ["light", 88, 6, 2.4], ["move", 92, 38, 74, 36]],
+      "camera": {"from": [6, -4, 1.6], "to": [3, -2.4, 1.6], "look_at": "builder", "lens_mm": 65, "words": "Half a circle round the hand, very slow"},
+      "light": "The lamp of the stop from the side, breath and rain shine in it",
+      "join": "The camera rises, the lamp goes out, only the rain stays",
+      "sound": {"hits": [{"t": 2.0, "name": "hand on steel", "tail": 1.2}, {"t": 5.0, "name": "bell, once", "tail": 5.0}], "voice": "none", "music": "the tune comes to rest"},
+      "items": ["tram", "builder", "street"]
+    },
+    {
+      "id": 4, "name": "Dark", "start": 18, "length": 4,
+      "action": "The street from above without light. Rain, and the bell rings out.",
+      "picture": [["horizon", 0], ["box", 8, 4, 26, 34, "roofs"], ["box", 66, 4, 26, 34, "roofs"], ["hero", 47, 10, 6, 20, "tram"], ["move", 50, 34, 50, 6]],
+      "camera": {"from": [0, 0, 18], "to": [0, 0, 26], "look_at": "tram", "lens_mm": 35, "words": "Rises straight up and comes to rest"},
+      "light": "Only the sky, wet roofs shine a little",
+      "join": "Slow to black, two seconds longer than the last sound",
+      "sound": {"hits": [], "voice": "none", "music": "silence"},
+      "items": ["tram", "street"]
+    }
+  ],
+  "items": [
+    {"name": "tram", "level": "hero", "size": "14.1 x 2.2 x 3.1 m", "moves": ["2 bogies", "wheels", "3 doors", "current collector"], "materials": ["painted steel, seven layers", "old glass", "wood"], "references": ["12 photos", "works drawing with sizes"], "source": "build"},
+    {"name": "builder", "level": "hero", "size": "1.72 m", "moves": ["walks", "lifts the hand", "breathes"], "materials": ["wool", "skin", "wet hat"], "references": ["6 photos of old coats", "walk filmed from the side"], "source": "MakeHuman body, clothes built"},
+    {"name": "umbrella", "level": "middle", "size": "0.9 m", "moves": ["rolls"], "materials": ["black cloth"], "references": ["2 photos"], "source": "free library"},
+    {"name": "street", "level": "background", "size": "120 x 14 m", "moves": [], "materials": ["wet asphalt", "rails 1,435 mm apart", "plaster"], "references": ["8 photos at night in the rain"], "source": "build, textures from Poly Haven"}
+  ],
+  "map": [["box", 4, 4, 34, 18, "houses"], ["box", 58, 4, 38, 18, "houses"], ["box", 4, 38, 92, 18, "houses"], ["hero", 62, 28, 14, 4, "tram"], ["person", 80, 26, 8, "stop"], ["light", 84, 24, 1.6], ["move", 30, 34, 56, 32, "camera 1"], ["move", 92, 36, 80, 34, "camera 3"]]
+}

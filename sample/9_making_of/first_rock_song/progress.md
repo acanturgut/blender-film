@@ -1,0 +1,116 @@
+- 02:38:01 CET Checked local recordings, re-amping source, recognisers and build tools.
+- 02:41:12 CET Compiled and tested the local NAM player and EQ. Mapped the DI takes against MIDI and measured string tuning, bends and harmonic pitches.
+- 02:41:12 CET Checked recognition on short isolated guitar passages and chose player-based stem routing.
+- 02:41:16 CET Wrote the 21-bar picture chart, radio windows, four lead cues and the 120-bar game arrangement for Shear Pin.
+- 02:43:27 CET Built drum, bass and rhythm parts, then checked attack locations and isolated held rhythm strings for both charts.
+- 02:45:49 CET Rendered the rhythm section. Drum kit and drum passed. Revised the right cabinet and let damped strings decay through the amps after a failed guitar recognition check.
+- 02:48:19 CET Cut the bend, double stops, palm noise, vibrato and pinch harmonics. Tested the four lead passages for digital silence in all radio windows and checked the two guitar buses.
+- 02:49:29 CET Film kit rendered from the matched mics, 274 strokes.
+- 02:49:34 CET Film bass printed with DI and parallel dUg grit.
+- 02:49:39 CET Film guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 02:49:43 CET Film guitar pass 2 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 02:49:44 CET Film guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 02:49:46 CET Film guitar pass 4 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 02:49:49 CET Film lead, natural harmonic and amp floor mixed. Verified the foreground guitar gates.
+- 02:49:49 CET Five stereo film buses printed at 24 bits. Checked silence through the choke to the first pickup.
+- 02:49:49 CET Film master verified at -9.9 LUFS, -1.2 dBTP. Checked format, unique bars and tail.
+- 02:49:51 CET Film recogniser checks completed. Review film_cut keyboard_musical 0.21
+- 02:53:00 CET Compared cabinet and drum balances, moved the right track to the JVM, gave the snare more body and rewrote the ending to answer the hook in the lower register.
+- 02:53:06 CET Film kit rendered from the matched mics, 274 strokes.
+- 02:53:14 CET Film bass printed with DI and parallel dUg grit.
+- 02:53:19 CET Film guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 02:53:24 CET Film guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 02:53:25 CET Film guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 02:53:27 CET Film guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 02:53:29 CET Film lead, natural harmonic and amp floor mixed. Verified the foreground guitar gates.
+- 02:53:29 CET Five stereo film buses printed at 24 bits. Checked silence through the choke to the first pickup.
+- 02:53:30 CET Film master verified at -10.1 LUFS, -1.3 dBTP. Checked format, unique bars and tail.
+- 02:53:33 CET Film recogniser checks completed. All specified thresholds passed.
+- 02:54:18 CET Read the bar charts against the drum and bass events. Rewrote descending solo figures as repeated double stops and curls, varied the last chorus and checked lead overlaps.
+- 02:54:24 CET Film kit rendered from the matched mics, 274 strokes.
+- 02:54:28 CET Film bass printed with DI and parallel dUg grit.
+- 02:54:33 CET Film guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 02:54:38 CET Film guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 02:54:39 CET Film guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 02:54:41 CET Film guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 02:54:43 CET Film lead, natural harmonic and amp floor mixed. Verified the foreground guitar gates.
+- 02:54:43 CET Five stereo film buses printed at 24 bits. Checked silence through the choke to the first pickup.
+- 02:54:44 CET Film master verified at -10.1 LUFS, -1.3 dBTP. Checked format, unique bars and tail.
+- 02:54:46 CET Film recogniser checks completed. All specified thresholds passed.
+- 02:54:52 CET Game kit rendered from the matched mics, 1659 strokes.
+- 02:55:15 CET Game bass printed with DI and parallel dUg grit.
+- 02:55:50 CET Game guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 02:56:32 CET Game guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 02:56:41 CET Game guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 02:56:49 CET Game guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 02:57:04 CET Game solo, chorus answers and harmonic stops mixed.
+- 02:57:07 CET Game master verified at -10.0 LUFS, -1.3 dBTP. Checked format, unique bars and tail.
+- 02:57:11 CET Game recogniser checks completed. Review song_full keyboard_musical 0.22
+- 02:57:11 CET Wrote the score, source manifest, credits and measured session report.
+- 02:58:11 CET Located high keyboard readings in the solo and one-second voice flags on squeals. Replaced those figures with clipped fourths and lower bends. Added 6 dB of stem headroom.
+- 02:58:20 CET Film kit rendered from the matched mics, 274 strokes.
+- 02:58:26 CET Film bass printed with DI and parallel dUg grit.
+- 02:58:39 CET Film kit rendered from the matched mics, 274 strokes.
+- 02:58:44 CET Film bass printed with DI and parallel dUg grit.
+- 02:58:49 CET Film guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 02:58:54 CET Film guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 02:58:56 CET Film guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 02:58:57 CET Film guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 02:58:59 CET Film lead, natural harmonic and amp floor mixed. Verified the foreground guitar gates.
+- 02:58:59 CET Five stereo film buses printed at 24 bits. Checked headroom and silence through the choke to the first pickup.
+- 02:59:00 CET Film master verified at -10.1 LUFS, -1.3 dBTP. Checked format, unique bars and tail.
+- 02:59:01 CET Film recogniser checks completed. All specified thresholds passed.
+- 02:59:10 CET Game kit rendered from the matched mics, 1659 strokes.
+- 02:59:43 CET Game bass printed with DI and parallel dUg grit.
+- 02:59:47 CET Checked alternative guitar buses against the main pair to the last bit. All radio windows on the isolated foreground are silent. Kit or opening guitar attack energy arrived by 1.25 ms.
+- 03:00:14 CET Game guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 03:00:38 CET Game guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 03:00:46 CET Game guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 03:00:54 CET Game guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 03:01:08 CET Game solo, chorus answers and harmonic stops mixed.
+- 03:01:11 CET Game master verified at -10.1 LUFS, -1.3 dBTP. Checked format, unique bars and tail.
+- 03:01:14 CET Game recogniser checks completed. Review song_full keyboard_musical 0.21
+- 03:01:14 CET Wrote the score, source manifest, credits and measured session report.
+- 03:03:14 CET Matched the film master from the printed stems with zero PCM difference. Checked game mix balances and added more weight to the second verse.
+- 03:03:15 CET Game kit rendered from the matched mics, 1659 strokes.
+- 03:03:15 CET Game bass printed with DI and parallel dUg grit.
+- 03:03:15 CET Game guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 03:03:15 CET Game guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 03:03:15 CET Game guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 03:03:15 CET Game guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 03:03:28 CET Game solo, chorus answers and harmonic stops mixed.
+- 03:03:32 CET Game master verified at -9.8 LUFS, -1.1 dBTP. Checked format, unique bars and tail.
+- 03:03:34 CET Game recogniser checks completed. All specified thresholds passed.
+- 03:05:08 CET Traced outlying single-sample jumps to the exact kick and snare buffer ends. Suppressed wrapped attack energy inside the FFT resampling guard.
+- 03:05:12 CET Film kit rendered from the matched mics, 274 strokes.
+- 03:05:17 CET Film bass printed with DI and parallel dUg grit.
+- 03:05:23 CET Film guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 03:05:27 CET Film guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 03:05:29 CET Film guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 03:05:30 CET Film guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 03:05:32 CET Film lead, natural harmonic and amp floor mixed. Verified the foreground guitar gates.
+- 03:05:32 CET Five stereo film buses printed at 24 bits. Checked headroom and silence through the choke to the first pickup.
+- 03:05:33 CET Film master verified at -10.1 LUFS, -1.3 dBTP. Checked format, unique bars and tail.
+- 03:05:34 CET Film recogniser checks completed. All specified thresholds passed.
+- 03:05:41 CET Game kit rendered from the matched mics, 1659 strokes.
+- 03:06:04 CET Game bass printed with DI and parallel dUg grit.
+- 03:06:26 CET Game guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 03:06:48 CET Game guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 03:06:57 CET Game guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 03:07:05 CET Game guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 03:07:25 CET Game solo, chorus answers and harmonic stops mixed.
+- 03:07:28 CET Game master verified at -9.8 LUFS, -1.1 dBTP. Checked format, unique bars and tail.
+- 03:07:32 CET Game recogniser checks completed. All specified thresholds passed.
+- 03:07:32 CET Wrote the score, source manifest, credits and measured session report.
+- 03:07:51 CET Verified clean rebuild. Checked 892 drum releases and both final tails, alternate split null, all call gaps, cue attacks within 1.27 ms, 1,324 source paths and an exact film master null from the stems.
+- 03:07:51 CET Removed temporary audition renders and session caches. Verified the delivery file list.
+- 07:09:38 CET Film kit rendered from the matched mics, 365 strokes.
+- 07:09:52 CET Film bass printed with DI and parallel dUg grit.
+- 07:10:08 CET Film guitar pass 1 re-amped through Bug1990-Lead-NoDrive-Cab.
+- 07:10:22 CET Film guitar pass 2 re-amped through JVM-OD2-RD-NoDrive-Cab.
+- 07:10:26 CET Film guitar pass 3 re-amped through Bug333-Crunch-NoDrive-Cab.
+- 07:10:29 CET Film guitar pass 4 re-amped through Bug6262-Crunch-NoDrive-Cab.
+- 07:10:37 CET Film lead, natural harmonic and amp floor mixed. Verified the foreground guitar gates.
+- 07:10:37 CET Five stereo film buses printed at 24 bits. Checked headroom and silence through the choke to the first pickup.
+- 07:10:39 CET Film master verified at -9.9 LUFS, -1.2 dBTP. Checked format, unique bars and tail.
+- 07:10:47 CET Film recogniser checks completed. All specified thresholds passed.

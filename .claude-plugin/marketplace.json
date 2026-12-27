@@ -1,0 +1,12 @@
+{
+  "name": "blender-film",
+  "owner": { "name": "acanturgut" },
+  "description": "The blender-film skill and the complete film it comes from",
+  "plugins": [
+    {
+      "name": "blender-film",
+      "source": "./",
+      "description": "Realistic films and game models in Blender, from the first idea to the finished video with sound"
+    }
+  ]
+}

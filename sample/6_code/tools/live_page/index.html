@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carrier film, live</title>
+<style>
+:root{--bg:#0b0f12;--track:#1b2329;--line:#2a343c;--ink:#efe9dc;--dim:#9aa7b2;--hot:#ff8c2e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.45 "Avenir Next",Avenir,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+main{max-width:1280px;margin:auto;padding:clamp(12px,2.4vw,32px)}
+.din{font-family:"DIN Condensed","Avenir Next Condensed",sans-serif;font-weight:700;line-height:1;letter-spacing:.01em}
+canvas{display:block;width:100%}
+.screen{position:relative;background:#000;overflow:hidden}
+.screen #view{aspect-ratio:960/402;height:auto}
+.inset{position:absolute;right:1.6%;top:3.6%;width:27%;box-shadow:0 0 0 1px rgb(239 233 220/.35),0 8px 28px rgb(0 0 0/.55)}
+.inset span{position:absolute;left:0;bottom:0;padding:1px 8px 2px;background:rgb(11 15 18/.78);font-size:13px}
+.cap{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:12px 0 18px;min-height:64px}
+.cap .din{font-size:30px;padding-top:4px}
+.cap small{font-size:15px;color:var(--dim)}
+.dot{align-self:center;display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.dot::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dim)}
+.is-live .dot::before{background:var(--hot);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{opacity:.35}}
+.bar{position:relative;height:clamp(72px,10vw,120px);background:repeating-linear-gradient(90deg,#10161a 0 3px,#182025 3px 4px);cursor:ew-resize;touch-action:none;outline-offset:6px}
+.bar canvas{height:100%}
+.bar b{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--bg);pointer-events:none}
+#head{position:absolute;top:-7px;bottom:-7px;width:2px;margin-left:-1px;background:var(--ink);pointer-events:none}
+.now{position:absolute;top:-11px;margin-left:-6px;border:6px solid transparent;border-top:8px solid var(--hot);border-bottom:0;pointer-events:none;transition:left .4s}
+#tip{position:absolute;bottom:8px;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#11161a;font-size:14px;padding:4px 10px;pointer-events:none;opacity:0;z-index:2}
+.bar:hover #tip.on{opacity:1}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:18px 0 30px}
+button{font:600 15px/1 "Avenir Next",Avenir,sans-serif;color:var(--ink);background:transparent;border:1px solid #55636f;padding:12px 16px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--ink)}
+button.go{background:var(--ink);border-color:var(--ink);color:#11161a}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.tools p{color:var(--dim);font-size:15px;flex:1 1 300px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px 36px;border-top:1px solid var(--line);padding:26px 0 30px}
+.facts .din{font-size:clamp(50px,7.4vw,86px)}
+.facts p{color:var(--dim);max-width:30ch}
+.facts .warn{color:var(--ink)}
+.facts .warn::before{content:"▲ ";color:var(--hot)}
+ol{list-style:none;border-top:1px solid var(--line)}
+li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(60px,2fr) minmax(104px,auto);gap:6px 20px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+li span:last-child{text-align:right}
+li .m{height:4px;background:var(--track);overflow:hidden}
+li .m i{display:block;height:100%;background:var(--ink);transition:width .6s}
+li.run .m i{background:var(--hot)}
+li.wait{color:var(--dim)}
+@media (max-width:560px){li{grid-template-columns:1fr auto}li .m{grid-column:1/-1;grid-row:2}.inset{width:34%}.inset span{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<main class="is-live" id="main">
+  <div class="screen"><canvas id="view" width="960" height="402" role="img" aria-label="Newest finished picture"></canvas>
+    <div class="inset" id="inset"><canvas id="mini" width="960" height="402"></canvas><span>Ship, newest</span></div></div>
+  <div class="cap"><span class="dot" id="mode">Live</span><span class="din" id="what">Loading</span><small id="which"></small></div>
+  <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Pictures of the film" aria-valuemin="1" aria-valuemax="2232"><canvas id="code" width="2232" height="12"></canvas><i class="now" id="n1"></i><i class="now" id="n2"></i><i id="head"></i><span id="tip"></span></div>
+  <div class="tools"><button class="go" id="play">Play what is finished</button><button id="live" hidden>Back to live</button><p>Each line is one picture of the film in its real colours. Dark lines are not finished or not loaded yet. The orange marks show where Blender draws now.</p></div>
+  <section class="facts" aria-live="polite">
+    <div><div class="din" id="pct">0 %</div><p id="pcts"></p></div>
+    <div><div class="din" id="eta">…</div><p id="etas"></p></div>
+    <div><div class="din" id="bat">…</div><p id="bats"></p></div>
+  </section>
+  <ol id="steps"></ol>
+</main>
+<script>
+const N=2232,$=q=>document.getElementById(q),view=$('view').getContext('2d'),mini=$('mini').getContext('2d'),code=$('code').getContext('2d'),fmt=n=>n.toLocaleString('en-US');
+let SCENES=[[0,'']];
+const scene=i=>SCENES.findLast(s=>s[0]<=i)[1];
+let T=new Uint32Array(N),S=null,mode='live',at=0,ready=[],playing=false,pos=0,last=0,turn=0,cache=new Map();
+function lines(){SCENES.slice(1).forEach(s=>{const b=document.createElement('b');b.style.left=s[0]/N*100+'%';$('bar').append(b)})}
+
+function load(i){const k=i+'.'+T[i];if(!cache.has(k)){const m=new Image;m.src=`/p/${String(i).padStart(4,'0')}.jpg?v=${T[i]}`;cache.set(k,m);if(cache.size>420)cache.delete(cache.keys().next().value)}return cache.get(k)}
+async function draw(ctx,i,mine=()=>true){const m=load(i);try{await m.decode()}catch{return}if(mine())ctx.drawImage(m,0,0,960,402)}
+function caption(i){at=i;$('head').style.left=(i+.5)/N*100+'%';$('what').textContent=scene(i);$('which').textContent=`Picture ${fmt(i+1)} of ${fmt(N)}`+(T[i]?`, finished ${new Date(T[i]*1e3).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}`:', not finished yet');const b=$('bar');b.setAttribute('aria-valuenow',i+1);b.setAttribute('aria-valuetext',scene(i))}
+function show(i){const t=++turn;caption(i);if(T[i])draw(view,i,()=>t===turn)}
+function set(m){mode=m;const l=m==='live';$('main').classList.toggle('is-live',l);$('mode').textContent=l?'Live':playing?'Playing':'Film so far';$('live').hidden=l;$('play').textContent=playing?'Pause':'Play what is finished';if(l)follow();else $('inset').hidden=true}
+function follow(){if(!S||mode!=='live')return;const fresh=i=>T[i]&&Date.now()/1e3-T[i]<1200,m=S.newMission,s=S.newShip,big=S.cut?1838:fresh(m)||T[m]>=T[s]?m:s;if(big!==at||T[big]!==follow.t){follow.t=T[big];show(big)}const two=big===m&&fresh(s)&&S.ship[0]<S.ship[1];$('inset').hidden=!two;if(two)draw(mini,s)}
+
+async function bar(){const b=await(await fetch('/bar')).arrayBuffer(),c=new Uint8Array(b,N*4),im=code.createImageData(N,12);T=new Uint32Array(b.slice(0,N*4));ready=[];for(let i=0;i<N;i++){if(!T[i])continue;ready.push(i);for(let r=0;r<12;r++){const o=(r*N+i)*4,q=(i*12+r)*3;im.data[o]=c[q];im.data[o+1]=c[q+1];im.data[o+2]=c[q+2];im.data[o+3]=255}}code.putImageData(im,0,0)}
+const STEPS=[['Ship scenes',s=>s.ship],['Flight over the island',s=>s.mission],['Sky, rain, smoke and fire added',s=>s.joined],['Light effects',s=>s.light],['Cut with music and sound',s=>[+s.cut,1]]];
+$('steps').innerHTML=STEPS.map(s=>`<li><span>${s[0]}</span><span class="m"><i></i></span><span></span></li>`).join('');
+function facts(s){
+  const p=Math.floor(s.all/s.total*100);$('pct').textContent=p+' %';$('pcts').textContent=`${fmt(s.all)} of ${fmt(s.total)} pictures are finished`+(s.loaded<s.all?`. This page has loaded ${fmt(s.loaded)} of them so far`:'')+'.';
+  if(s.cut){$('eta').textContent='Ready';$('etas').textContent='The film is finished, nothing is newer than it.'}
+  else if(s.all>=s.total){$('eta').textContent='Soon';$('etas').textContent='All pictures are there. Now run 6_code/run/07_finish_film.py.'}
+  else if(s.still>14){$('eta').textContent='Paused';$('etas').textContent=`${fmt(s.total-s.all)} pictures are missing, no new one for ${s.still<120?s.still+' minutes':Math.round(s.still/60)+' hours'}. Go on with 6_code/run/05_render_scenes.py.`}
+  else{$('eta').textContent='About '+s.eta;$('etas').textContent='All pictures finished, if the speed stays like now. Then come light effects and cut.'}
+  $('bat').textContent=s.battery+' %';$('bats').textContent=s.cable?'Battery. The charger is connected.':'Battery, without charger. macOS slows the graphics chip down now.';$('bats').className=s.cable?'':'warn';
+  document.title=p+' % Carrier film, live';
+  [...$('steps').children].forEach((li,k)=>{const[a,b]=STEPS[k][1](s),d=a>=b;li.className=d?'':a?'run':'wait';li.querySelector('i').style.width=a/b*100+'%';li.lastChild.textContent=d?'Done':b>1&&a?`${fmt(a)} of ${fmt(b)}`:'Waiting'});
+  for(const[id,i,on]of[['n1',s.newShip,s.ship[0]<s.ship[1]],['n2',s.newMission,s.mission[0]<s.mission[1]]]){$(id).hidden=!on;$(id).style.left=(i+.5)/N*100+'%'}}
+async function poll(){try{S=await(await fetch('/state')).json();if(SCENES.length<2){SCENES=S.scenes;lines()}await bar();facts(S);follow()}catch{$('mode').textContent='No connection'}setTimeout(poll,document.hidden?15000:3000)}
+
+function step(t){if(!playing)return;const n=Math.floor((t-last)*24/1000);if(n>0&&ready.length){last+=n*1000/24;pos=(pos+Math.min(n,6))%ready.length;const m=load(ready[pos]);if(m.complete&&m.naturalWidth){turn++;view.drawImage(m,0,0,960,402)}caption(ready[pos]);for(let k=1;k<50;k++)load(ready[(pos+k)%ready.length])}requestAnimationFrame(step)}
+function near(i){let b=0,e=ready.length-1;while(b<e){const m=b+e>>1;ready[m]<i?b=m+1:e=m}return b}
+$('play').onclick=()=>{playing=!playing;if(playing){pos=mode==='live'?0:near(at);last=performance.now();requestAnimationFrame(step)}set('film')};
+$('live').onclick=()=>{playing=false;at=-1;set('live')};
+const place=e=>{const r=$('bar').getBoundingClientRect();return Math.max(0,Math.min(N-1,Math.floor((e.clientX-r.left)/r.width*N)))};
+const scrub=i=>{playing=false;set('film');show(i)};
+$('bar').onpointerdown=e=>{$('bar').setPointerCapture(e.pointerId);scrub(place(e))};
+$('bar').onpointermove=e=>{const i=place(e);$('tip').className='on';$('tip').style.left=Math.max(9,Math.min(91,i/N*100))+'%';$('tip').textContent=scene(i)+(T[i]?'':', not finished yet');if(e.buttons)scrub(i)};
+$('bar').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1,PageUp:-24,PageDown:24}[e.key];if(d)scrub(Math.max(0,Math.min(N-1,at+d*(e.shiftKey?24:1))));else if(e.key===' ')$('play').click();else return;e.preventDefault()};
+poll();
+</script>
+</html>

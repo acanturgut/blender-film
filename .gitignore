@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+# what get_downloads.py and the scripts bring: never into the repository
+sample/1_video/*.mp4
+sample/1_video/stills/*.png
+sample/3_game_models/*.glb
+sample/3_game_models/*.fbx
+sample/3_game_models/textures/
+sample/4_sound/**/*.wav
+sample/4_sound/**/*.mp3
+sample/4_sound/**/*.og[gv]
+sample/4_sound/**/*.webm
+sample/5_projects/*
+!sample/5_projects/README.md
+sample/7_textures/*
+!sample/7_textures/README.md
+sample/9_making_of/**/*.mp4
+sample/9_making_of/**/*.wav
+sample/9_making_of/**/*.png
+sample/8_work/*
+!sample/8_work/README.md
+!sample/8_work/1_raw_ship_pictures/
+sample/8_work/1_raw_ship_pictures/*
+!sample/8_work/1_raw_ship_pictures/shot_*.json

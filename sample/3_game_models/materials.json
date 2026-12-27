@@ -1,0 +1,2487 @@
+{
+ "a_glow": {
+  "color": [
+   0.5,
+   0.05,
+   0.015
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.1,
+   0.03
+  ],
+  "strength": 14.0
+ },
+ "a_mark": {
+  "rough": 0.62,
+  "metal": 0.0,
+  "spec": 0.5,
+  "alpha": "color",
+  "color": "a_mark_color.png"
+ },
+ "a_screen": {
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ],
+  "rough": 0.25,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": "a_mark_color.png",
+  "strength": 1.6
+ },
+ "a_window": {
+  "color": [
+   0.03600000143051147,
+   0.04080000042915344,
+   0.03839999914169311
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.3599999944368998,
+  "spec": 0.5
+ },
+ "acframe": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "acframe_color.jpg",
+  "orm": "acframe_orm.jpg",
+  "rough": 0.552,
+  "rough_fbx": "acframe_rough.jpg",
+  "normal": "acframe_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "acgrey": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "acgrey_color.jpg",
+  "orm": "acgrey_orm.jpg",
+  "rough": 0.559,
+  "metal": 0.008,
+  "rough_fbx": "acgrey_rough.jpg",
+  "normal": "acgrey_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "acred": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "acred_color.jpg",
+  "orm": "acred_orm.jpg",
+  "rough": 0.521,
+  "metal": 0.008,
+  "rough_fbx": "acred_rough.jpg",
+  "normal": "acframe_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "acwhite": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "acwhite_color.jpg",
+  "orm": "acwhite_orm.jpg",
+  "rough": 0.465,
+  "metal": 0.008,
+  "rough_fbx": "acwhite_rough.jpg",
+  "normal": "acwhite_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "acyellow": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "acyellow_color.jpg",
+  "orm": "acred_orm.jpg",
+  "rough": 0.536,
+  "metal": 0.008,
+  "rough_fbx": "acred_rough.jpg",
+  "normal": "acframe_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "aerial_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "aerial_skin_color.jpg",
+  "orm": "aerial_skin_orm.jpg",
+  "rough": 0.645,
+  "metal": 0.048,
+  "rough_fbx": "aerial_skin_rough.jpg",
+  "normal": "aerial_skin_normal.jpg"
+ },
+ "anchor": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "anchor_color.jpg",
+  "orm": "anchor_orm.jpg",
+  "rough": 0.675,
+  "metal": 0.023,
+  "rough_fbx": "anchor_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "anchorchain": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "anchorchain_color.jpg",
+  "orm": "anchorchain_orm.jpg",
+  "rough": 0.521,
+  "metal": 0.563,
+  "rough_fbx": "anchorchain_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 0.6
+ },
+ "b_bar": {
+  "color": [
+   0.09000000357627869,
+   0.041999999433755875,
+   0.02199999988079071
+  ],
+  "rough": 0.75,
+  "metal": 0.699999988079071,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "b_break": {
+  "rough": 0.9459862112998962,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "b_break_color.jpg",
+  "normal": "b_break_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "b_in": {
+  "rough": 0.8518247604370117,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "b_in_color.jpg",
+  "normal": "b_in_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "b_soot": {
+  "color": [
+   0.07097149640321732,
+   0.06393171101808548,
+   0.056118037551641464
+  ],
+  "rough": 0.8518247604370117,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "normal": "b_in_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "barrack_long_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "barrack_long_skin_color.jpg",
+  "orm": "barrack_long_skin_orm.jpg",
+  "rough": 0.702,
+  "metal": 0.257,
+  "rough_fbx": "barrack_long_skin_rough.jpg",
+  "normal": "barrack_long_skin_normal.jpg"
+ },
+ "barrack_short_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "barrack_short_skin_color.jpg",
+  "orm": "barrack_short_skin_orm.jpg",
+  "rough": 0.704,
+  "metal": 0.255,
+  "rough_fbx": "barrack_short_skin_rough.jpg",
+  "normal": "barrack_short_skin_normal.jpg"
+ },
+ "black": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "black_color.jpg",
+  "orm": "black_orm.jpg",
+  "rough": 0.47,
+  "rough_fbx": "black_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "bomb_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "bomb_skin_color.jpg",
+  "orm": "bomb_skin_orm.jpg",
+  "rough": 0.618,
+  "metal": 0.048,
+  "rough_fbx": "bomb_skin_rough.jpg",
+  "normal": "bomb_skin_normal.jpg"
+ },
+ "boot": {
+  "color": [
+   0.014245032332837582,
+   0.013041377067565918,
+   0.011680608615279198
+  ],
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "orm": "boot_orm.jpg",
+  "rough": 0.58,
+  "rough_fbx": "boot_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "brass": {
+  "color": [
+   0.5199999809265137,
+   0.3400000035762787,
+   0.10999999940395355
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 1.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "bridgeglass": {
+  "color": [
+   0.03119999885559082,
+   0.03720000028610229,
+   0.035399998426437373
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.4233333468437195,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "c_link": {
+  "color": "c_link_color.png",
+  "rough": 0.45000003896471436,
+  "metal": 0.7,
+  "spec": 0.5,
+  "alpha": "color",
+  "normal": "c_link_normal.png"
+ },
+ "c_lit": {
+  "color": [
+   0.8,
+   0.7,
+   0.5
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.72,
+   0.38
+  ],
+  "strength": 2.2
+ },
+ "c_net": {
+  "rough": 0.8999999761581421,
+  "metal": 0.0,
+  "spec": 0.5,
+  "alpha": "color",
+  "color": "c_net_color.png",
+  "metres_per_tile": 4.0
+ },
+ "c_red": {
+  "color": [
+   0.5,
+   0.02,
+   0.01
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.05,
+   0.02
+  ],
+  "strength": 20.0
+ },
+ "cabin_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "cabin_skin_color.jpg",
+  "orm": "cabin_skin_orm.jpg",
+  "rough": 0.646,
+  "metal": 0.075,
+  "rough_fbx": "cabin_skin_rough.jpg",
+  "normal": "cabin_skin_normal.jpg"
+ },
+ "camo": {
+  "rough": 0.9004617929458618,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "camo_color.jpg",
+  "normal": "camo_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "canopy": {
+  "color": [
+   0.053999998569488526,
+   0.05490000128746032,
+   0.053099999427795405
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.25,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "canvas": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.25,
+  "color": "canvas_color.jpg",
+  "orm": "canvas_orm.jpg",
+  "rough": 0.896,
+  "rough_fbx": "canvas_rough.jpg",
+  "normal": "canvas_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "capcloth": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "capcloth_color.jpg",
+  "orm": "capcloth_orm.jpg",
+  "rough": 0.901,
+  "rough_fbx": "capcloth_rough.jpg",
+  "normal": "capcloth_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "carport_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "carport_skin_color.jpg",
+  "orm": "carport_skin_orm.jpg",
+  "rough": 0.516,
+  "metal": 0.677,
+  "rough_fbx": "carport_skin_rough.jpg",
+  "normal": "carport_skin_normal.jpg"
+ },
+ "catplate": {
+  "metal": 0.62,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "catplate_color.jpg",
+  "orm": "catplate_orm.jpg",
+  "rough": 0.571,
+  "rough_fbx": "catplate_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 1.4
+ },
+ "ceramic": {
+  "color": [
+   0.5,
+   0.4699999988079071,
+   0.4099999964237213
+  ],
+  "rough": 0.699999988079071,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "chain": {
+  "metal": 0.8,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "chain_color.jpg",
+  "orm": "chain_orm.jpg",
+  "rough": 0.521,
+  "rough_fbx": "chain_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "chrome": {
+  "color": [
+   0.7200000286102295,
+   0.7200000286102295,
+   0.699999988079071
+  ],
+  "rough": 0.11999999731779099,
+  "metal": 1.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "clearplastic": {
+  "color": [
+   0.550000011920929,
+   0.5600000023841858,
+   0.5600000023841858
+  ],
+  "rough": 0.07999999821186066,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "coaming": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.25,
+  "color": "coaming_color.jpg",
+  "orm": "coaming_orm.jpg",
+  "rough": 0.936,
+  "rough_fbx": "coaming_rough.jpg",
+  "normal": "coaming_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "coat": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.3199999928474426,
+  "color": "coat_color.jpg",
+  "orm": "coat_orm.jpg",
+  "rough": 0.799,
+  "rough_fbx": "coat_rough.jpg",
+  "normal": "coat_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "coatedge": {
+  "rough": 0.8983901739120483,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "coatedge_color.jpg",
+  "normal": "capcloth_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "cockpit": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "cockpit_color.jpg",
+  "orm": "cockpit_orm.jpg",
+  "rough": 0.634,
+  "rough_fbx": "cockpit_rough.jpg",
+  "normal": "cockpit_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "console": {
+  "rough": 0.5500885874413832,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "console_color.jpg",
+  "normal": "console_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "cracktape": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "cracktape_color.jpg",
+  "orm": "cracktape_orm.jpg",
+  "rough": 0.398,
+  "metal": 0.517,
+  "rough_fbx": "cracktape_rough.jpg",
+  "normal": "cracktape_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "cranial": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "cranial_color.jpg",
+  "orm": "cranial_orm.jpg",
+  "rough": 0.449,
+  "rough_fbx": "cranial_rough.jpg",
+  "normal": "cranial_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "dark": {
+  "color": [
+   0.006000000052154064,
+   0.006000000052154064,
+   0.006000000052154064
+  ],
+  "rough": 0.8999999761581421,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "decal": {
+  "metal": 0.0,
+  "spec": 0.5,
+  "alpha": "color",
+  "color": "decal_color.png",
+  "orm": "decal_orm.jpg",
+  "rough": 0.524,
+  "rough_fbx": "decal_rough.jpg",
+  "metres_per_tile": 4.0
+ },
+ "deck": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "deck_color.jpg",
+  "orm": "deck_orm.jpg",
+  "rough": 0.944,
+  "metal": 0.013,
+  "rough_fbx": "deck_rough.jpg",
+  "normal": "deck_normal.jpg"
+ },
+ "defence_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "defence_skin_color.jpg",
+  "orm": "defence_skin_orm.jpg",
+  "rough": 0.849,
+  "metal": 0.055,
+  "rough_fbx": "defence_skin_rough.jpg",
+  "normal": "defence_skin_normal.jpg"
+ },
+ "e2dskin": {
+  "alpha": 1.0,
+  "spec": 0.41999998688697815,
+  "color": "e2dskin_color.jpg",
+  "orm": "e2dskin_orm.jpg",
+  "rough": 0.416,
+  "metal": 0.0,
+  "rough_fbx": "e2dskin_rough.jpg",
+  "normal": "e2dskin_normal.jpg"
+ },
+ "earcup": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "earcup_color.jpg",
+  "orm": "earcup_orm.jpg",
+  "rough": 0.441,
+  "rough_fbx": "earcup_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "earcupblack": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "earcupblack_color.jpg",
+  "orm": "earcup_orm.jpg",
+  "rough": 0.441,
+  "rough_fbx": "earcup_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "edge": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "edge_color.jpg",
+  "orm": "edge_orm.jpg",
+  "rough": 0.595,
+  "metal": 0.014,
+  "rough_fbx": "edge_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "elastic": {
+  "rough": 0.8621454238891602,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "elastic_color.jpg",
+  "normal": "elastic_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "elev": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "elev_color.jpg",
+  "orm": "elev_orm.jpg",
+  "rough": 0.594,
+  "metal": 0.014,
+  "rough_fbx": "elev_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "esc_array": {
+  "rough": 0.6127632856369019,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_array_color.jpg",
+  "normal": "esc_array_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "esc_blue": {
+  "rough": 0.51466965675354,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_blue_color.jpg",
+  "normal": "esc_array_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "esc_deck": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_deck_color.jpg",
+  "orm": "esc_deck_orm.jpg",
+  "rough": 0.985,
+  "rough_fbx": "esc_deck_rough.jpg",
+  "normal": "esc_deck_normal.png",
+  "metres_per_tile": 2.0
+ },
+ "esc_haze": {
+  "rough": 0.5146954655647278,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_haze_color.jpg",
+  "normal": "esc_haze_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "esc_haze2": {
+  "rough": 0.51466965675354,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_haze2_color.jpg",
+  "normal": "esc_array_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "esc_hull": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_hull_color.jpg",
+  "orm": "esc_hull_orm.jpg",
+  "rough": 0.41,
+  "rough_fbx": "esc_hull_rough.jpg",
+  "normal": "esc_hull_normal.jpg"
+ },
+ "esc_hull2": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_hull2_color.jpg",
+  "orm": "esc_hull2_orm.jpg",
+  "rough": 0.423,
+  "rough_fbx": "esc_hull2_rough.jpg",
+  "normal": "esc_hull2_normal.jpg"
+ },
+ "esc_line": {
+  "rough": 0.800000011920929,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_line_color.jpg",
+  "metres_per_tile": 4.0
+ },
+ "esc_side": {
+  "rough": 0.5146954655647278,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_side_color.jpg",
+  "normal": "esc_haze_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "esc_soot": {
+  "color": [
+   0.14807969331741333,
+   0.147995263338089,
+   0.14459791779518127
+  ],
+  "rough": 0.51466965675354,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "normal": "esc_array_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "esc_stack": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_stack_color.jpg",
+  "orm": "esc_stack_orm.jpg",
+  "rough": 0.758,
+  "rough_fbx": "esc_stack_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "esc_white": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "esc_white_color.jpg",
+  "orm": "esc_white_orm.jpg",
+  "rough": 0.438,
+  "rough_fbx": "esc_white_rough.jpg",
+  "normal": "esc_array_normal.png",
+  "metres_per_tile": 18.3
+ },
+ "eye": {
+  "color": [
+   0.6000000238418579,
+   0.550000011920929,
+   0.5
+  ],
+  "rough": 0.10000000149011612,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "f18mark": {
+  "metal": 0.0,
+  "spec": 0.41999998688697815,
+  "alpha": "color",
+  "color": "f18mark_color.png",
+  "orm": "f18mark_orm.jpg",
+  "rough": 0.486,
+  "rough_fbx": "f18mark_rough.jpg",
+  "normal": "f18mark_normal.jpg"
+ },
+ "f18skin": {
+  "alpha": 1.0,
+  "spec": 0.41999998688697815,
+  "color": "f18skin_color.jpg",
+  "orm": "f18skin_orm.jpg",
+  "rough": 0.45,
+  "metal": 0.0,
+  "rough_fbx": "f18skin_rough.jpg",
+  "normal": "f18skin_normal.jpg"
+ },
+ "fitting": {
+  "metal": 0.75,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "fitting_color.jpg",
+  "orm": "fitting_orm.jpg",
+  "rough": 0.381,
+  "rough_fbx": "fitting_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "flag": {
+  "rough": 0.7532618784644463,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "decal_color.png",
+  "normal": "black_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "flak_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "flak_skin_color.jpg",
+  "orm": "flak_skin_orm.jpg",
+  "rough": 0.687,
+  "metal": 0.133,
+  "rough_fbx": "flak_skin_rough.jpg",
+  "normal": "flak_skin_normal.jpg"
+ },
+ "flight": {
+  "rough": 0.9010087251663208,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "flight_color.jpg",
+  "normal": "camo_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "foldmetal": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "foldmetal_color.jpg",
+  "orm": "foldmetal_orm.jpg",
+  "rough": 0.566,
+  "metal": 0.404,
+  "rough_fbx": "foldmetal_rough.jpg",
+  "normal": "acframe_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "fuel_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "fuel_skin_color.jpg",
+  "orm": "fuel_skin_orm.jpg",
+  "rough": 0.638,
+  "metal": 0.066,
+  "rough_fbx": "fuel_skin_rough.jpg",
+  "normal": "fuel_skin_normal.jpg"
+ },
+ "gatehouse_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "gatehouse_skin_color.jpg",
+  "orm": "gatehouse_skin_orm.jpg",
+  "rough": 0.873,
+  "metal": 0.004,
+  "rough_fbx": "gatehouse_skin_rough.jpg",
+  "normal": "gatehouse_skin_normal.jpg"
+ },
+ "gearblack": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "elastic_color.jpg",
+  "orm": "capcloth_orm.jpg",
+  "rough": 0.901,
+  "rough_fbx": "capcloth_rough.jpg",
+  "normal": "gearblack_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "gearolive": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "gearolive_color.jpg",
+  "orm": "capcloth_orm.jpg",
+  "rough": 0.901,
+  "rough_fbx": "capcloth_rough.jpg",
+  "normal": "gearolive_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "gearwhite": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "gearwhite_color.jpg",
+  "orm": "gearwhite_orm.jpg",
+  "rough": 0.611,
+  "metal": 0.024,
+  "rough_fbx": "gearwhite_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "gearyellow": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "gearyellow_color.jpg",
+  "orm": "gearyellow_orm.jpg",
+  "rough": 0.611,
+  "metal": 0.025,
+  "rough_fbx": "gearwhite_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "generator_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "generator_skin_color.jpg",
+  "orm": "generator_skin_orm.jpg",
+  "rough": 0.746,
+  "metal": 0.076,
+  "rough_fbx": "generator_skin_rough.jpg",
+  "normal": "generator_skin_normal.jpg"
+ },
+ "genset_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "genset_skin_color.jpg",
+  "orm": "genset_skin_orm.jpg",
+  "rough": 0.686,
+  "metal": 0.084,
+  "rough_fbx": "genset_skin_rough.jpg",
+  "normal": "genset_skin_normal.jpg"
+ },
+ "glass": {
+  "color": [
+   0.012000000104308128,
+   0.017000000923871994,
+   0.017000000923871994
+  ],
+  "rough": 0.03008527722376815,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "normal": "black_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "glassdark": {
+  "color": [
+   0.004000000189989805,
+   0.004999999888241291,
+   0.006000000052154064
+  ],
+  "rough": 0.05000000074505806,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "glove": {
+  "rough": 0.726433515548706,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.3499999940395355,
+  "color": "glove_color.jpg",
+  "normal": "capcloth_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "glovegreen": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "flight_color.jpg",
+  "orm": "glovegreen_orm.jpg",
+  "rough": 0.783,
+  "rough_fbx": "glovegreen_rough.jpg",
+  "normal": "capcloth_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "glovepad": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "earcupblack_color.jpg",
+  "orm": "boot_orm.jpg",
+  "rough": 0.57,
+  "rough_fbx": "boot_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "glovetan": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.3499999940395355,
+  "color": "glovetan_color.jpg",
+  "orm": "glovetan_orm.jpg",
+  "rough": 0.655,
+  "rough_fbx": "glovetan_rough.jpg",
+  "normal": "glovetan_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "grate": {
+  "color": [
+   0.054999999701976776,
+   0.054999999701976776,
+   0.0560000017285347
+  ],
+  "rough": 0.6000000238418579,
+  "metal": 0.5,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "green": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "green_color.jpg",
+  "orm": "elev_orm.jpg",
+  "rough": 0.594,
+  "metal": 0.014,
+  "rough_fbx": "elev_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "greydark": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "greydark_color.jpg",
+  "orm": "black_orm.jpg",
+  "rough": 0.47,
+  "rough_fbx": "black_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "greylight": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "greylight_color.jpg",
+  "orm": "acred_orm.jpg",
+  "rough": 0.521,
+  "metal": 0.008,
+  "rough_fbx": "greylight_rough.jpg",
+  "normal": "acframe_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "gsuit": {
+  "rough": 0.725399374961853,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.4000000059604645,
+  "color": "gsuit_color.jpg",
+  "normal": "camo_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "gun": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "gun_color.jpg",
+  "orm": "gun_orm.jpg",
+  "rough": 0.453,
+  "rough_fbx": "gun_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "gunner_LOD0_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "gunner_LOD0_skin_color.jpg",
+  "orm": "gunner_LOD0_skin_orm.jpg",
+  "rough": 0.875,
+  "metal": 0.004,
+  "rough_fbx": "gunner_LOD0_skin_rough.jpg",
+  "normal": "gunner_LOD0_skin_normal.jpg"
+ },
+ "gunner_LOD1_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "gunner_LOD1_skin_color.jpg",
+  "orm": "gunner_LOD1_skin_orm.jpg",
+  "rough": 0.862,
+  "metal": 0.005,
+  "rough_fbx": "gunner_LOD1_skin_rough.jpg",
+  "normal": "gunner_LOD1_skin_normal.jpg"
+ },
+ "gunner_LOD2_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "gunner_LOD2_skin_color.jpg",
+  "orm": "gunner_LOD2_skin_orm.jpg",
+  "rough": 0.849,
+  "metal": 0.007,
+  "rough_fbx": "gunner_LOD2_skin_rough.jpg",
+  "normal": "gunner_LOD2_skin_normal.jpg"
+ },
+ "hair": {
+  "color": [
+   0.019999999552965164,
+   0.012000000104308128,
+   0.00800000037997961
+  ],
+  "rough": 0.47999998927116394,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "hazard": {
+  "rough": 0.5,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "hazard_color.jpg",
+  "metres_per_tile": 4.0
+ },
+ "haze": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "haze_color.jpg",
+  "orm": "elev_orm.jpg",
+  "rough": 0.594,
+  "metal": 0.014,
+  "rough_fbx": "elev_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "haze2": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "haze2_color.jpg",
+  "orm": "elev_orm.jpg",
+  "rough": 0.594,
+  "metal": 0.014,
+  "rough_fbx": "elev_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "hose": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "hose_color.jpg",
+  "orm": "boot_orm.jpg",
+  "rough": 0.57,
+  "rough_fbx": "boot_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "hq_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "hq_skin_color.jpg",
+  "orm": "hq_skin_orm.jpg",
+  "rough": 0.798,
+  "metal": 0.013,
+  "rough_fbx": "hq_skin_rough.jpg",
+  "normal": "hq_skin_normal.jpg"
+ },
+ "hudglass": {
+  "color": [
+   0.04800000071525574,
+   0.05699999928474426,
+   0.05039999842643737
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.25,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "hudgreen": {
+  "color": [
+   0.10000000149011612,
+   1.0,
+   0.25
+  ],
+  "rough": 0.5,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.10000000149011612,
+   1.0,
+   0.25
+  ],
+  "strength": 1.600000023841858,
+  "metres_per_tile": 4.0
+ },
+ "hull": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "hull_color.jpg",
+  "orm": "hull_orm.jpg",
+  "rough": 0.5,
+  "rough_fbx": "hull_rough.jpg",
+  "normal": "hull_normal.jpg"
+ },
+ "inside": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "inside_color.jpg",
+  "orm": "inside_orm.jpg",
+  "rough": 0.583,
+  "metal": 0.014,
+  "rough_fbx": "inside_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "intake": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "intake_color.jpg",
+  "orm": "intake_orm.jpg",
+  "rough": 0.494,
+  "metal": 0.008,
+  "rough_fbx": "intake_rough.jpg",
+  "normal": "acwhite_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "iris": {
+  "rough": 0.07999999821186066,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "iris_color.jpg",
+  "metres_per_tile": 1.0
+ },
+ "jbdface": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "jbdface_color.jpg",
+  "orm": "jbdface_orm.jpg",
+  "rough": 0.617,
+  "metal": 0.203,
+  "rough_fbx": "jbdface_rough.jpg",
+  "normal": "jbdface_normal.jpg"
+ },
+ "jeep_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "jeep_skin_color.jpg",
+  "orm": "jeep_skin_orm.jpg",
+  "rough": 0.712,
+  "metal": 0.09,
+  "rough_fbx": "jeep_skin_rough.jpg",
+  "normal": "jeep_skin_normal.jpg"
+ },
+ "jersey": {
+  "rough": 0.8986583948135376,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "jersey_color.jpg",
+  "normal": "jersey_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "jetwhite": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "jetwhite_color.jpg",
+  "orm": "jetwhite_orm.jpg",
+  "rough": 0.581,
+  "rough_fbx": "jetwhite_rough.jpg",
+  "normal": "jetwhite_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "khaki": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "khaki_color.jpg",
+  "orm": "capcloth_orm.jpg",
+  "rough": 0.898,
+  "rough_fbx": "capcloth_rough.jpg",
+  "normal": "camo_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "knitcloth": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "capcloth_color.jpg",
+  "orm": "knitcloth_orm.jpg",
+  "rough": 0.909,
+  "rough_fbx": "knitcloth_rough.jpg",
+  "normal": "knitcloth_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "knitolive": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "gearolive_color.jpg",
+  "orm": "knitcloth_orm.jpg",
+  "rough": 0.909,
+  "rough_fbx": "knitcloth_rough.jpg",
+  "normal": "knitcloth_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "lace": {
+  "rough": 0.8621454238891602,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "lace_color.jpg",
+  "normal": "elastic_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "lamp": {
+  "color": [
+   1.0,
+   0.800000011920929,
+   0.5199999809265137
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.800000011920929,
+   0.5199999809265137
+  ],
+  "strength": 3.0,
+  "metres_per_tile": 4.0
+ },
+ "lampamber": {
+  "color": [
+   1.0,
+   0.5799999833106995,
+   0.10000000149011612
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.5799999833106995,
+   0.10000000149011612
+  ],
+  "strength": 9.0,
+  "metres_per_tile": 4.0
+ },
+ "lampedge": {
+  "color": [
+   0.41999998688697815,
+   0.6200000047683716,
+   1.0
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.41999998688697815,
+   0.6200000047683716,
+   1.0
+  ],
+  "strength": 0.3499999940395355,
+  "metres_per_tile": 4.0
+ },
+ "lampform": {
+  "color": [
+   0.550000011920929,
+   0.800000011920929,
+   0.4000000059604645
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.550000011920929,
+   0.800000011920929,
+   0.4000000059604645
+  ],
+  "strength": 0.05000000074505806,
+  "metres_per_tile": 4.0
+ },
+ "lampgreen": {
+  "color": [
+   0.10000000149011612,
+   1.0,
+   0.41999998688697815
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.10000000149011612,
+   1.0,
+   0.41999998688697815
+  ],
+  "strength": 5.0,
+  "metres_per_tile": 4.0
+ },
+ "lampgreenoff": {
+  "color": [
+   0.012000000104308128,
+   0.1599999964237213,
+   0.07500000298023224
+  ],
+  "rough": 0.11999999731779099,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "lampred": {
+  "color": [
+   1.0,
+   0.04500000178813934,
+   0.019999999552965164
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.04500000178813934,
+   0.019999999552965164
+  ],
+  "strength": 1.600000023841858,
+  "metres_per_tile": 4.0
+ },
+ "lampredoff": {
+  "color": [
+   0.30000001192092896,
+   0.012000000104308128,
+   0.009999999776482582
+  ],
+  "rough": 0.11999999731779099,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "lampwarm": {
+  "color": [
+   1.0,
+   0.7200000286102295,
+   0.41999998688697815
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.7200000286102295,
+   0.41999998688697815
+  ],
+  "strength": 1.600000023841858,
+  "metres_per_tile": 4.0
+ },
+ "launcher_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "launcher_skin_color.jpg",
+  "orm": "launcher_skin_orm.jpg",
+  "rough": 0.657,
+  "metal": 0.108,
+  "rough_fbx": "launcher_skin_rough.jpg",
+  "normal": "launcher_skin_normal.jpg"
+ },
+ "leather": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "leather_color.jpg",
+  "orm": "leather_orm.jpg",
+  "rough": 0.52,
+  "rough_fbx": "leather_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "lens": {
+  "color": [
+   0.019999999552965164,
+   0.03999999910593033,
+   0.10000000149011612
+  ],
+  "rough": 0.019999999552965164,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "lensamber": {
+  "color": [
+   0.24000000357627868,
+   0.12599999606609344,
+   0.027000001072883605
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.5633333325386047,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "lensclear": {
+  "color": [
+   0.053999998569488526,
+   0.05520000100135803,
+   0.05460000157356262
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.25,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "lensdark": {
+  "color": [
+   0.013500000536441802,
+   0.013500000536441802,
+   0.015000000223517418
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.9533333318928877,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "lensred": {
+  "color": [
+   0.41999998688697815,
+   0.012000000104308128,
+   0.00800000037997961
+  ],
+  "rough": 0.14000000059604645,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.41999998688697815,
+   0.012000000104308128,
+   0.00800000037997961
+  ],
+  "strength": 0.10000000149011612,
+  "metres_per_tile": 4.0
+ },
+ "limbus": {
+  "color": [
+   0.05999999865889549,
+   0.04800000041723251,
+   0.041999999433755875
+  ],
+  "rough": 0.10000000149011612,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "loader_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "loader_skin_color.jpg",
+  "orm": "loader_skin_orm.jpg",
+  "rough": 0.66,
+  "metal": 0.092,
+  "rough_fbx": "loader_skin_rough.jpg",
+  "normal": "loader_skin_normal.jpg"
+ },
+ "lorry_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "lorry_skin_color.jpg",
+  "orm": "lorry_skin_orm.jpg",
+  "rough": 0.714,
+  "metal": 0.076,
+  "rough_fbx": "lorry_skin_rough.jpg",
+  "normal": "lorry_skin_normal.jpg"
+ },
+ "maskgrey": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "maskgrey_color.jpg",
+  "orm": "earcup_orm.jpg",
+  "rough": 0.441,
+  "rough_fbx": "earcup_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "mast": {
+  "color": [
+   0.550000011920929,
+   0.5400000214576721,
+   0.5099999904632568
+  ],
+  "rough": 0.30000001192092896,
+  "metal": 1.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "mfd": {
+  "color": [
+   0.004000000189989805,
+   0.004000000189989805,
+   0.004999999888241291
+  ],
+  "rough": 0.1599999964237213,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "strength": 1.0,
+  "emit": "mfd_emit.jpg",
+  "metres_per_tile": 4.0
+ },
+ "mh60skin": {
+  "alpha": 1.0,
+  "spec": 0.41999998688697815,
+  "color": "mh60skin_color.jpg",
+  "orm": "mh60skin_orm.jpg",
+  "rough": 0.467,
+  "metal": 0.0,
+  "rough_fbx": "mh60skin_rough.jpg",
+  "normal": "mh60skin_normal.jpg"
+ },
+ "missile_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "missile_skin_color.jpg",
+  "orm": "missile_skin_orm.jpg",
+  "rough": 0.59,
+  "metal": 0.001,
+  "rough_fbx": "missile_skin_rough.jpg",
+  "normal": "missile_skin_normal.jpg"
+ },
+ "net": {
+  "color": [
+   0.04500000178813934,
+   0.04500000178813934,
+   0.041999999433755875
+  ],
+  "rough": 0.8500000238418579,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "nonskid": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "nonskid_color.jpg",
+  "orm": "esc_deck_orm.jpg",
+  "rough": 0.985,
+  "rough_fbx": "esc_deck_rough.jpg",
+  "normal": "esc_deck_normal.png",
+  "metres_per_tile": 2.0
+ },
+ "nozzle": {
+  "metal": 0.9,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "nozzle_color.jpg",
+  "orm": "nozzle_orm.jpg",
+  "rough": 0.462,
+  "rough_fbx": "nozzle_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "nozzlein": {
+  "metal": 0.5,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "nozzlein_color.jpg",
+  "orm": "nozzlein_orm.jpg",
+  "rough": 0.662,
+  "rough_fbx": "nozzlein_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "nozzlering": {
+  "metal": 0.9,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "nozzlering_color.jpg",
+  "orm": "nozzlering_orm.jpg",
+  "rough": 0.542,
+  "rough_fbx": "nozzlering_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "officer_LOD0_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "officer_LOD0_skin_color.jpg",
+  "orm": "officer_LOD0_skin_orm.jpg",
+  "rough": 0.913,
+  "metal": 0.003,
+  "rough_fbx": "officer_LOD0_skin_rough.jpg",
+  "normal": "officer_LOD0_skin_normal.jpg"
+ },
+ "officer_LOD1_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "officer_LOD1_skin_color.jpg",
+  "orm": "officer_LOD1_skin_orm.jpg",
+  "rough": 0.893,
+  "metal": 0.004,
+  "rough_fbx": "officer_LOD1_skin_rough.jpg",
+  "normal": "officer_LOD1_skin_normal.jpg"
+ },
+ "officer_LOD2_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "officer_LOD2_skin_color.jpg",
+  "orm": "officer_LOD2_skin_orm.jpg",
+  "rough": 0.886,
+  "metal": 0.005,
+  "rough_fbx": "officer_LOD2_skin_rough.jpg",
+  "normal": "officer_LOD2_skin_normal.jpg"
+ },
+ "olive": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "olive_color.jpg",
+  "orm": "olive_orm.jpg",
+  "rough": 0.602,
+  "metal": 0.01,
+  "rough_fbx": "olive_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 1.6
+ },
+ "orange": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "orange_color.jpg",
+  "orm": "orange_orm.jpg",
+  "rough": 0.594,
+  "metal": 0.02,
+  "rough_fbx": "orange_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "orangeplastic": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "orangeplastic_color.jpg",
+  "orm": "orangeplastic_orm.jpg",
+  "rough": 0.371,
+  "rough_fbx": "fitting_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "panelblack": {
+  "color": [
+   0.01600000075995922,
+   0.01600000075995922,
+   0.017000000923871994
+  ],
+  "rough": 0.41999998688697815,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "paper": {
+  "color": [
+   0.6600000262260437,
+   0.6499999761581421,
+   0.5799999833106995
+  ],
+  "rough": 0.800000011920929,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "pilothelmet": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "pilothelmet_color.jpg",
+  "orm": "pilothelmet_orm.jpg",
+  "rough": 0.43,
+  "rough_fbx": "pilothelmet_rough.jpg",
+  "metres_per_tile": 1.0
+ },
+ "pilotvisor": {
+  "color": [
+   0.009999999776482582,
+   0.010999999940395355,
+   0.014000000432133675
+  ],
+  "rough": 0.02500000037252903,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "plastic": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "black_color.jpg",
+  "orm": "plastic_orm.jpg",
+  "rough": 0.401,
+  "rough_fbx": "fitting_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "pumps_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "pumps_skin_color.jpg",
+  "orm": "pumps_skin_orm.jpg",
+  "rough": 0.828,
+  "metal": 0.046,
+  "rough_fbx": "pumps_skin_rough.jpg",
+  "normal": "pumps_skin_normal.jpg"
+ },
+ "pupil": {
+  "color": [
+   0.0020000000949949026,
+   0.0020000000949949026,
+   0.0020000000949949026
+  ],
+  "rough": 0.10000000149011612,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "radar_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "radar_skin_color.jpg",
+  "orm": "radar_skin_orm.jpg",
+  "rough": 0.651,
+  "metal": 0.088,
+  "rough_fbx": "radar_skin_rough.jpg",
+  "normal": "radar_skin_normal.jpg"
+ },
+ "radarhouse_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "radarhouse_skin_color.jpg",
+  "orm": "radarhouse_skin_orm.jpg",
+  "rough": 0.778,
+  "metal": 0.078,
+  "rough_fbx": "radarhouse_skin_rough.jpg",
+  "normal": "radarhouse_skin_normal.jpg"
+ },
+ "raft": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "raft_color.jpg",
+  "orm": "raft_orm.jpg",
+  "rough": 0.583,
+  "metal": 0.012,
+  "rough_fbx": "raft_rough.jpg",
+  "normal": "raft_normal.png",
+  "metres_per_tile": 1.2
+ },
+ "ramp": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "ramp_color.jpg",
+  "orm": "ramp_orm.jpg",
+  "rough": 0.538,
+  "rough_fbx": "ramp_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "red": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "red_color.jpg",
+  "orm": "orange_orm.jpg",
+  "rough": 0.594,
+  "metal": 0.02,
+  "rough_fbx": "orange_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "redbead": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "redbead_color.jpg",
+  "orm": "redbead_orm.jpg",
+  "rough": 0.341,
+  "rough_fbx": "redbead_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "redcord": {
+  "rough": 0.8621454238891602,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "redcord_color.jpg",
+  "normal": "elastic_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "rib": {
+  "rough": 0.8979530930519104,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "rib_color.jpg",
+  "normal": "rib_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "rifle_LOD0_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifle_LOD0_skin_color.jpg",
+  "orm": "rifle_LOD0_skin_orm.jpg",
+  "rough": 0.506,
+  "metal": 0.279,
+  "rough_fbx": "rifle_LOD0_skin_rough.jpg",
+  "normal": "rifle_LOD0_skin_normal.jpg"
+ },
+ "rifle_LOD1_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifle_LOD1_skin_color.jpg",
+  "orm": "rifle_LOD1_skin_orm.jpg",
+  "rough": 0.512,
+  "metal": 0.279,
+  "rough_fbx": "rifle_LOD1_skin_rough.jpg",
+  "normal": "rifle_LOD1_skin_normal.jpg"
+ },
+ "rifle_LOD2_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifle_LOD2_skin_color.jpg",
+  "orm": "rifle_LOD2_skin_orm.jpg",
+  "rough": 0.532,
+  "metal": 0.278,
+  "rough_fbx": "rifle_LOD2_skin_rough.jpg",
+  "normal": "rifle_LOD2_skin_normal.jpg"
+ },
+ "rifle_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifle_skin_color.jpg",
+  "orm": "rifle_skin_orm.jpg",
+  "rough": 0.506,
+  "metal": 0.279,
+  "rough_fbx": "rifle_skin_rough.jpg",
+  "normal": "rifle_skin_normal.jpg"
+ },
+ "rifleman_LOD0_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifleman_LOD0_skin_color.jpg",
+  "orm": "rifleman_LOD0_skin_orm.jpg",
+  "rough": 0.913,
+  "metal": 0.002,
+  "rough_fbx": "rifleman_LOD0_skin_rough.jpg",
+  "normal": "rifleman_LOD0_skin_normal.jpg"
+ },
+ "rifleman_LOD1_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifleman_LOD1_skin_color.jpg",
+  "orm": "rifleman_LOD1_skin_orm.jpg",
+  "rough": 0.895,
+  "metal": 0.002,
+  "rough_fbx": "rifleman_LOD1_skin_rough.jpg",
+  "normal": "rifleman_LOD1_skin_normal.jpg"
+ },
+ "rifleman_LOD2_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "rifleman_LOD2_skin_color.jpg",
+  "orm": "rifleman_LOD2_skin_orm.jpg",
+  "rough": 0.886,
+  "metal": 0.002,
+  "rough_fbx": "rifleman_LOD2_skin_rough.jpg",
+  "normal": "rifleman_LOD2_skin_normal.jpg"
+ },
+ "rope": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.25,
+  "color": "rope_color.jpg",
+  "orm": "rope_orm.jpg",
+  "rough": 0.915,
+  "rough_fbx": "rope_rough.jpg",
+  "normal": "rope_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "ropelight": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.25,
+  "color": "ropelight_color.jpg",
+  "orm": "rope_orm.jpg",
+  "rough": 0.896,
+  "rough_fbx": "rope_rough.jpg",
+  "normal": "rope_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "rubber": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "rubber_color.jpg",
+  "orm": "rubber_orm.jpg",
+  "rough": 0.74,
+  "rough_fbx": "rubber_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "s_glow": {
+  "color": [
+   0.5,
+   0.3,
+   0.15
+  ],
+  "rough": 0.5,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   1.0,
+   0.62,
+   0.3
+  ],
+  "strength": 30.0
+ },
+ "screen": {
+  "color": [
+   0.029999999329447746,
+   0.2199999988079071,
+   0.11999999731779099
+  ],
+  "rough": 0.20000000298023224,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.029999999329447746,
+   0.2199999988079071,
+   0.11999999731779099
+  ],
+  "strength": 1.399999976158142,
+  "metres_per_tile": 4.0
+ },
+ "sealant": {
+  "color": [
+   0.009999999776482582,
+   0.009999999776482582,
+   0.010999999940395355
+  ],
+  "rough": 0.7799999713897705,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "metres_per_tile": 4.0
+ },
+ "seat": {
+  "color": [
+   0.019078649580478668,
+   0.019541723653674126,
+   0.019987041130661964
+  ],
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "orm": "seat_orm.jpg",
+  "rough": 0.583,
+  "rough_fbx": "seat_rough.jpg",
+  "normal": "cockpit_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "signaller_LOD0_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "signaller_LOD0_skin_color.jpg",
+  "orm": "signaller_LOD0_skin_orm.jpg",
+  "rough": 0.895,
+  "metal": 0.004,
+  "rough_fbx": "signaller_LOD0_skin_rough.jpg",
+  "normal": "signaller_LOD0_skin_normal.jpg"
+ },
+ "signaller_LOD1_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "signaller_LOD1_skin_color.jpg",
+  "orm": "signaller_LOD1_skin_orm.jpg",
+  "rough": 0.875,
+  "metal": 0.004,
+  "rough_fbx": "signaller_LOD1_skin_rough.jpg",
+  "normal": "signaller_LOD1_skin_normal.jpg"
+ },
+ "signaller_LOD2_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "signaller_LOD2_skin_color.jpg",
+  "orm": "signaller_LOD2_skin_orm.jpg",
+  "rough": 0.862,
+  "metal": 0.005,
+  "rough_fbx": "signaller_LOD2_skin_rough.jpg",
+  "normal": "signaller_LOD2_skin_normal.jpg"
+ },
+ "skin": {
+  "rough": 0.46580928564071655,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.41999998688697815,
+  "color": "skin_color.jpg",
+  "normal": "skin_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "softblack": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "black_color.jpg",
+  "orm": "softblack_orm.jpg",
+  "rough": 0.7,
+  "rough_fbx": "softblack_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "soot": {
+  "color": [
+   0.012000000104308128,
+   0.010999999940395355,
+   0.009999999776482582
+  ],
+  "rough": 0.8500000238418579,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "spinner": {
+  "color": [
+   0.013000000268220901,
+   0.014000000432133675,
+   0.01600000075995922
+  ],
+  "rough": 0.46000000834465027,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 4.0
+ },
+ "steel": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "steel_color.jpg",
+  "orm": "steel_orm.jpg",
+  "rough": 0.471,
+  "metal": 0.922,
+  "rough_fbx": "steel_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "steelgear": {
+  "metal": 0.9,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "steelgear_color.jpg",
+  "orm": "steelgear_orm.jpg",
+  "rough": 0.381,
+  "rough_fbx": "fitting_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "stencil": {
+  "rough": 0.8199999928474426,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "stencil_color.jpg",
+  "metres_per_tile": 1.0
+ },
+ "store_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "store_skin_color.jpg",
+  "orm": "store_skin_orm.jpg",
+  "rough": 0.952,
+  "metal": 0.001,
+  "rough_fbx": "store_skin_rough.jpg",
+  "normal": "store_skin_normal.jpg"
+ },
+ "strap": {
+  "rough": 0.8621454238891602,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "strap_color.jpg",
+  "normal": "elastic_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "strapblack": {
+  "rough": 0.8621454238891602,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "lace_color.jpg",
+  "normal": "elastic_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "supply_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "supply_skin_color.jpg",
+  "orm": "supply_skin_orm.jpg",
+  "rough": 0.751,
+  "metal": 0.05,
+  "rough_fbx": "supply_skin_rough.jpg",
+  "normal": "supply_skin_normal.jpg"
+ },
+ "t_clear": {
+  "color": [
+   0.051600000858306884,
+   0.05460000157356262,
+   0.052799999713897705
+  ],
+  "rough": 0.03,
+  "metal": 0.0,
+  "alpha": 0.25,
+  "spec": 0.5
+ },
+ "tank_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "tank_skin_color.jpg",
+  "orm": "tank_skin_orm.jpg",
+  "rough": 0.697,
+  "metal": 0.097,
+  "rough_fbx": "tank_skin_rough.jpg",
+  "normal": "tank_skin_normal.jpg"
+ },
+ "tanker_LOD0_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "tanker_LOD0_skin_color.jpg",
+  "orm": "tanker_LOD0_skin_orm.jpg",
+  "rough": 0.913,
+  "metal": 0.003,
+  "rough_fbx": "tanker_LOD0_skin_rough.jpg",
+  "normal": "tanker_LOD0_skin_normal.jpg"
+ },
+ "tanker_LOD1_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "tanker_LOD1_skin_color.jpg",
+  "orm": "tanker_LOD1_skin_orm.jpg",
+  "rough": 0.891,
+  "metal": 0.003,
+  "rough_fbx": "tanker_LOD1_skin_rough.jpg",
+  "normal": "tanker_LOD1_skin_normal.jpg"
+ },
+ "tanker_LOD2_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "tanker_LOD2_skin_color.jpg",
+  "orm": "tanker_LOD2_skin_orm.jpg",
+  "rough": 0.886,
+  "metal": 0.004,
+  "rough_fbx": "tanker_LOD2_skin_rough.jpg",
+  "normal": "tanker_LOD2_skin_normal.jpg"
+ },
+ "tape": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "tape_color.jpg",
+  "orm": "cracktape_orm.jpg",
+  "rough": 0.398,
+  "metal": 0.517,
+  "rough_fbx": "cracktape_rough.jpg",
+  "normal": "cracktape_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "teeth": {
+  "color": [
+   0.6200000047683716,
+   0.5600000023841858,
+   0.46000000834465027
+  ],
+  "rough": 0.2199999988079071,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "track": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "track_color.jpg",
+  "orm": "track_orm.jpg",
+  "rough": 0.628,
+  "metal": 0.805,
+  "rough_fbx": "track_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "trouser": {
+  "rough": 0.8996988534927368,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "trouser_color.jpg",
+  "normal": "camo_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "turret": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "turret_color.jpg",
+  "orm": "turret_orm.jpg",
+  "rough": 0.565,
+  "metal": 0.008,
+  "rough_fbx": "foldmetal_rough.jpg",
+  "normal": "acframe_normal.png",
+  "metres_per_tile": 3.0
+ },
+ "velcro": {
+  "rough": 0.8621454238891602,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "lace_color.jpg",
+  "normal": "elastic_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "vest": {
+  "rough": 0.9032003283500671,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.2199999988079071,
+  "color": "gearolive_color.jpg",
+  "normal": "vest_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "wandlens": {
+  "color": [
+   0.8999999761581421,
+   0.25999999046325684,
+   0.014999999664723873
+  ],
+  "rough": 0.2199999988079071,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "emit": [
+   0.8999999761581421,
+   0.25999999046325684,
+   0.014999999664723873
+  ],
+  "strength": 0.3499999940395355,
+  "metres_per_tile": 1.0
+ },
+ "watch_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "watch_skin_color.jpg",
+  "orm": "watch_skin_orm.jpg",
+  "rough": 0.684,
+  "metal": 0.423,
+  "rough_fbx": "watch_skin_rough.jpg",
+  "normal": "watch_skin_normal.jpg"
+ },
+ "watchface": {
+  "color": [
+   0.009999999776482582,
+   0.012000000104308128,
+   0.014000000432133675
+  ],
+  "rough": 0.05999999865889549,
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "metres_per_tile": 1.0
+ },
+ "water_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "water_skin_color.jpg",
+  "orm": "water_skin_orm.jpg",
+  "rough": 0.642,
+  "metal": 0.393,
+  "rough_fbx": "water_skin_rough.jpg",
+  "normal": "water_skin_normal.jpg"
+ },
+ "white": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "white_color.jpg",
+  "orm": "white_orm.jpg",
+  "rough": 0.589,
+  "metal": 0.014,
+  "rough_fbx": "white_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "wire": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "wire_color.jpg",
+  "orm": "wire_orm.jpg",
+  "rough": 0.445,
+  "metal": 0.854,
+  "rough_fbx": "wire_rough.jpg",
+  "normal": "anchorchain_normal.png",
+  "metres_per_tile": 0.3
+ },
+ "workshop_skin": {
+  "ao": "orm",
+  "alpha": 1.0,
+  "spec": 0.45,
+  "color": "workshop_skin_color.jpg",
+  "orm": "workshop_skin_orm.jpg",
+  "rough": 0.836,
+  "metal": 0.011,
+  "rough_fbx": "workshop_skin_rough.jpg",
+  "normal": "workshop_skin_normal.jpg"
+ },
+ "y_flag": {
+  "rough": 0.8600000351218444,
+  "metal": 0.0,
+  "spec": 0.25,
+  "alpha": 1.0,
+  "color": "y_flag_color.jpg",
+  "normal": "y_flag_normal.png"
+ },
+ "y_wire": {
+  "color": [
+   0.035,
+   0.034,
+   0.033
+  ],
+  "rough": 0.55,
+  "metal": 0.4,
+  "alpha": 1.0,
+  "spec": 0.5
+ },
+ "yellow": {
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "yellow_color.jpg",
+  "orm": "yellow_orm.jpg",
+  "rough": 0.593,
+  "metal": 0.024,
+  "rough_fbx": "yellow_rough.jpg",
+  "normal": "anchor_normal.png",
+  "metres_per_tile": 4.0
+ },
+ "yellowmetal": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "yellowmetal_color.jpg",
+  "orm": "earcup_orm.jpg",
+  "rough": 0.441,
+  "rough_fbx": "earcup_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ },
+ "zip": {
+  "metal": 0.0,
+  "alpha": 1.0,
+  "spec": 0.5,
+  "color": "black_color.jpg",
+  "orm": "boot_orm.jpg",
+  "rough": 0.57,
+  "rough_fbx": "boot_rough.jpg",
+  "normal": "black_normal.png",
+  "metres_per_tile": 1.0
+ }
+}
